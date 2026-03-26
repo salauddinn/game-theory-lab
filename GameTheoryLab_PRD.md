@@ -6,28 +6,29 @@ GameTheoryLab is an interactive web platform that allows users to simulate strat
 ---
 
 # 🧠 Vision
-To make game theory intuitive, visual, and experiment-driven by enabling users to:
-- Run simulations
-- Modify incentives
-- Observe emergent behavior
+To make game theory as addictive and intuitive as a strategy game. We transform complex mathematical concepts into a **play-first** experience where users:
+- **Play** through relatable human dilemmas.
+- **See** invisible incentives via dynamic visualizations.
+- **Connect** with a global community of strategic thinkers.
 
 ---
 
 # 🎯 Goals
-- Provide an interactive learning experience
-- Enable experimentation with strategic systems
-- Demonstrate how incentives influence outcomes
-- Build a strong developer portfolio project
+- **Accessibility First**: Make game theory understandable for anyone in <5 minutes.
+- **Engaging Learning**: Use "Hero missions" to guide users from basics to mastery.
+- **Community Connection**: Enable real-time PvP "Duels" to test strategies against humans.
+- **Visual Excellence**: WOW users with a premium, game-like interface and smooth animations.
 
 ---
 
 # 📄 Product Requirements Document (PRD)
 
 ## 1. Problem Statement
-Game theory is:
-- Hard to visualize
-- Mostly theoretical
-- Not interactive for learners
+Existing game theory resources are:
+- **Intimidating**: Heavy on math, light on fun.
+- **Static**: Textbooks can't show emergent behavior in real-time.
+- **Isolated**: No way to easily test your "gut feeling" against real people or adaptive AIs.
+- **Invisible**: The "why" behind strategic failure is hard to see without visualization.
 
 ---
 
@@ -40,27 +41,26 @@ Game theory is:
 ---
 
 ## 3. Core Features (MVP)
-### 🎮 Game Engine
-- Prisoner’s Dilemma (iterated)
-- Configurable number of rounds
+### 🚀 Onboarding Lab (Zero-to-Hero)
+- **60-Second Intro**: Relatable "Group Project" dilemma simulation.
+- **Jargon Buster**: Interactive tooltips for all academic terms.
 
-### 🤖 Agent Types
-- Always Defect
-- Always Cooperate
-- Tit-for-Tat
-- Random
-- Ethical Agent
+### 🏅 The Hero's Strategy Journey (Story Mode)
+- **Missions**: Chapters like "The Trust Fall" and "The Shared Well".
+- **Narrative Reveal**: Story-driven explanation of theory after playing.
 
-### ⚙️ Simulation Controls
-- Agent distribution sliders
-- Payoff customization
-- Noise toggle
-- Incentive layer toggle
+### ⚔️ The Arena (Multiplayer)
+- **PvP Duels**: Real-time 1v1 Prisoner's Dilemma vs humans.
+- **Global Leaderboard**: ELO-based ranking for "Top Strategists".
 
-### 📊 Outputs
-- Cooperation rate
-- Average payoff
-- Strategy distribution
+### 🧪 The Laboratory (Sandbox)
+- **Agent Builder**: Visual logic editor for custom strategies.
+- **Evolution Pit**: Massive simulations with 100+ agents evolving.
+
+### 🎨 Visual Gamification
+- **Animated Scores**: Satisfying feedback for winning/losing points.
+- **Strategy Personas**: Dynamic avatars for AI strategies (e.g., "The Grudge").
+- **Heatmaps**: Live visualization of cooperation/defection clusters.
 
 ---
 
@@ -73,18 +73,38 @@ Game theory is:
 
 # 🧱 System Architecture
 
-## MVP
-Next.js (React) + JS Simulation
+## MVP — Frontend Only (No Backend Needed)
+Everything runs in the browser. The game engine, AI agents, and visualizations are all client-side JavaScript.
 
-## Future
-Frontend → FastAPI → Python Engine → PostgreSQL
+```
+┌──────────────────────────────────┐
+│       Next.js (React) App        │
+│  ┌────────┐  ┌────────────────┐  │
+│  │ UI     │  │ Game Engine    │  │
+│  │ React  │◄►│ (Pure JS)      │  │
+│  │ Comps  │  │ Agents, Payoff │  │
+│  └────────┘  └────────────────┘  │
+│  ┌────────────────────────────┐  │
+│  │ Charts (Recharts)          │  │
+│  └────────────────────────────┘  │
+└──────────────────────────────────┘
+        Hosted on Vercel (free)
+```
+
+## Future (When Backend is Needed)
+| Feature | Requires |
+|---------|----------|
+| Multiplayer PvP | WebSocket server |
+| User accounts | Auth + DB |
+| Leaderboards | PostgreSQL |
+| AI Tutor | LLM API |
 
 ---
 
 # 💻 Tech Stack
 Frontend: Next.js, Tailwind, Recharts  
-Backend: FastAPI (future)  
-Hosting: Vercel + Render  
+Backend: None (MVP) → FastAPI (future)  
+Hosting: Vercel (free tier)  
 
 ---
 
@@ -120,18 +140,20 @@ Day 9–10: Deploy
 
 ---
 
-# 💼 Business Plan
-Free + Paid model  
-Target: students, devs  
+# 💰 Pricing
+**100% Free** — No paid tiers, no paywalls.  
+Business model to be explored later once we have users and traction.
 
 ---
 
-# 🔮 Future
-- Multiplayer  
-- AI agents  
-- Marketplace  
+# 🔮 Future (Post-MVP)
+- Multiplayer PvP (requires backend)  
+- User accounts & leaderboards  
+- AI Tutor (LLM-powered)  
+- Mobile app  
+- Business model exploration  
 
 ---
 
 # 🚀 Outcome
-Strong portfolio + real product
+A polished, free game theory learning platform + strong portfolio project
