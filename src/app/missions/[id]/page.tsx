@@ -4,6 +4,7 @@ import { TrustFallPlaySurface } from "@/components/missions/trust-fall/TrustFall
 import { SharedWellPlaySurface } from "@/components/missions/shared-well/SharedWellPlaySurface";
 import { SkyHuntersPlaySurface } from "@/components/missions/sky-hunters/SkyHuntersPlaySurface";
 import { UltimatumPlaySurface } from "@/components/missions/take-it-or-leave-it/UltimatumPlaySurface";
+import { BlindAuctionPlaySurface } from "@/components/missions/blind-auction/BlindAuctionPlaySurface";
 import { getMissionById } from "@/lib/mission-framework/registry";
 
 export default async function MissionPage({
@@ -74,6 +75,21 @@ export default async function MissionPage({
         explain={<p>Rejections are a costly punishment for unfairness.</p>}
         futureUse={<p>Applies to salary negotiations and trade agreements.</p>}
         tryNext={<p>Finally, uncover the winner's curse in the Blind Auction.</p>}
+      />
+    );
+  }
+
+  if (mission.id === "blind-auction") {
+    return (
+      <MissionShell
+        title={mission.title}
+        concept={mission.concept}
+        story="Bid on an item with a private value. The highest bidder wins."
+        playSurface={<BlindAuctionPlaySurface />}
+        result={<p>The highest bid resolves the auction and awards profit.</p>}
+        explain={<p>Winning an auction often means you overpaid (The Winner's Curse).</p>}
+        futureUse={<p>Common in ad bidding, housing markets, and contract work.</p>}
+        tryNext={<p>You have unlocked all missions. Head to the lab to experiment.</p>}
       />
     );
   }
