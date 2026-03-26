@@ -1,4 +1,4 @@
-import { getPayoff } from "./payoffMatrix";
+import { resolveTrustFallRound } from "@/lib/games/prisoners-dilemma/engine";
 import type { Move, RoundResult, StrategyKey } from "./types";
 
 export function resolveRound({
@@ -11,16 +11,23 @@ export function resolveRound({
   opponentKey: StrategyKey;
   previousPlayerMove: Move | null;
 }): RoundResult {
-  const [playerPayoff, aiPayoff] = getPayoff(playerMove, opponentMove);
+  const engineResult = resolveTrustFallRound({
+    playerMove,
+    aiMove: opponentMove,
+  });
+
+  const baseResult = {
+    playerMove,
+    aiMove: opponentMove,
+    playerPayoff: engineResult.playerPayoff,
+    aiPayoff: engineResult.aiPayoff,
+    opponentKey,
+    outcomeLabel: engineResult.outcomeLabel,
+  };
 
   if (playerMove === "C" && opponentMove === "C") {
     return {
-      playerMove,
-      aiMove: opponentMove,
-      playerPayoff,
-      aiPayoff,
-      opponentKey,
-      outcomeLabel: "Mutual cooperation",
+      ...baseResult,
       resultSummary: "You both stayed quiet and earned a solid outcome.",
       strategyTags: ["trust", "stability"],
     };
@@ -28,12 +35,7 @@ export function resolveRound({
 
   if (playerMove === "D" && opponentMove === "C") {
     return {
-      playerMove,
-      aiMove: opponentMove,
-      playerPayoff,
-      aiPayoff,
-      opponentKey,
-      outcomeLabel: "You betrayed a trusting partner",
+      ...baseResult,
       resultSummary: "You gained the highest short-term reward this round.",
       strategyTags: ["temptation", "betrayal"],
     };
@@ -41,24 +43,14 @@ export function resolveRound({
 
   if (playerMove === "C" && opponentMove === "D") {
     return {
-      playerMove,
-      aiMove: opponentMove,
-      playerPayoff,
-      aiPayoff,
-      opponentKey,
-      outcomeLabel: "You were betrayed",
+      ...baseResult,
       resultSummary: "Trust was punished because the opponent defected.",
       strategyTags: ["risk", "betrayal"],
     };
   }
 
   return {
-    playerMove,
-    aiMove: opponentMove,
-    playerPayoff,
-    aiPayoff,
-    opponentKey,
-    outcomeLabel: "Mutual defection",
+    ...baseResult,
     resultSummary: "You both protected yourselves and both did poorly.",
     strategyTags: ["defense", "stalemate"],
   };

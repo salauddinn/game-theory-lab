@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { createStrategyMap } from "@/lib/game/strategies";
 import { resolveRound } from "@/lib/game/resolveRound";
@@ -56,13 +57,18 @@ export function PrisonersDilemmaGame() {
         <div className="space-y-4">
           <RoundResultCard result={result} />
           {!showExplanation ? (
-            <button
-              type="button"
-              className="text-sm font-semibold text-tertiary transition hover:text-primary"
-              onClick={() => setShowExplanation(true)}
-            >
-              💡 Why did this happen?
-            </button>
+            <div className="flex items-center gap-4">
+              <button
+                type="button"
+                className="text-sm font-semibold text-tertiary transition hover:text-primary"
+                onClick={() => setShowExplanation(true)}
+              >
+                💡 Why did this happen?
+              </button>
+              <Link href="/missions/trust-fall" className="text-sm font-semibold text-primary">
+                Open full mission
+              </Link>
+            </div>
           ) : null}
           {showExplanation ? <ExplanationPanel result={result} /> : null}
         </div>

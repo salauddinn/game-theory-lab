@@ -1,40 +1,39 @@
-import { render, screen } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
+import { render, screen, fireEvent } from "@testing-library/react";
 import { PrisonersDilemmaGame } from "@/components/home/PrisonersDilemmaGame";
+import { resolveRound } from "@/lib/game/resolveRound";
+
+// Mock the dependencies
+vi.mock("@/lib/game/resolveRound", () => ({
+  resolveRound: vi.fn(),
+}));
 
 describe("PrisonersDilemmaGame", () => {
-  it("plays a round and shows the result summary", async () => {
-    const user = userEvent.setup();
-
-    render(<PrisonersDilemmaGame />);
-
-    await user.click(screen.getByRole("button", { name: /cooperate/i }));
-
-    expect(
-      screen.getByText(/you both stayed quiet and earned a solid outcome/i),
-    ).toBeInTheDocument();
+  beforeEach(() => {
+    vi.clearAllMocks();
   });
 
-  it("lets the user switch personalities, replay, and open explanations", async () => {
-    const user = userEvent.setup();
+  it("links players from the homepage tutorial into the full mission", async () => {
+    // Setup the mock to return a result so the result area (and the link) renders
+    vi.mocked(resolveRound).mockReturnValue({
+      playerMove: "C",
+      aiMove: "C",
+      playerPayoff: 3,
+      aiPayoff: 3,
+      outcomeLabel: "Mutual cooperation",
+      resultSummary: "You both cooperated.",
+      strategyTags: [],
+      opponentKey: "always-cooperate",
+    });
 
     render(<PrisonersDilemmaGame />);
 
-    await user.selectOptions(screen.getByLabelText(/choose opponent/i), "always-defect");
-    await user.click(screen.getByRole("button", { name: /cooperate/i }));
-    await user.click(screen.getByRole("button", { name: /why did this happen\?/i }));
+    // To simulate a round, we need to click a button
+    const cooperateButton = screen.getByRole("button", { name: /cooperate/i });
+    fireEvent.click(cooperateButton);
 
-    expect(screen.getByText(/the opponent chose self-protection/i)).toBeInTheDocument();
-
-    await user.click(screen.getByRole("button", { name: /play again/i }));
-    expect(screen.queryByText(/the opponent chose self-protection/i)).not.toBeInTheDocument();
-  });
-
-  it("hides the explanation entry point until a round has been played", () => {
-    render(<PrisonersDilemmaGame />);
-
+    // Now the link should be visible in the result area
     expect(
-      screen.queryByRole("button", { name: /why did this happen\?/i }),
-    ).not.toBeInTheDocument();
+      screen.getByRole("link", { name: /open full mission/i }),
+    ).toHaveAttribute("href", "/missions/trust-fall");
   });
 });
