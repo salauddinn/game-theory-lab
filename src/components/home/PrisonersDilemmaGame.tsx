@@ -13,12 +13,16 @@ export function PrisonersDilemmaGame() {
   const strategies = useMemo(() => createStrategyMap(), []);
   const [selectedStrategy, setSelectedStrategy] =
     useState<StrategyKey>("always-cooperate");
-  const [previousPlayerMove, setPreviousPlayerMove] = useState<Move | null>(null);
+  const [previousPlayerMove, setPreviousPlayerMove] = useState<Move | null>(
+    null,
+  );
   const [result, setResult] = useState<RoundResult | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
 
   function playRound(playerMove: Move) {
-    const opponentMove = strategies[selectedStrategy].decide({ previousPlayerMove });
+    const opponentMove = strategies[selectedStrategy].decide({
+      previousPlayerMove,
+    });
     const nextResult = resolveRound({
       playerMove,
       opponentMove,
@@ -37,7 +41,7 @@ export function PrisonersDilemmaGame() {
   }
 
   return (
-    <section>
+    <section className="space-y-5 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass)] p-8 backdrop-blur">
       <RoundControls onChoose={playRound} />
       <ReplayPanel
         selectedStrategy={selectedStrategy}
@@ -49,18 +53,20 @@ export function PrisonersDilemmaGame() {
         onReplay={resetRound}
       />
       {result ? (
-        <>
+        <div className="space-y-4">
           <RoundResultCard result={result} />
-          <button
-            type="button"
-            className="rounded-full bg-[var(--accent)] px-4 py-2 text-white transition hover:bg-[var(--accent-dark)]"
-            onClick={() => setShowExplanation(true)}
-          >
-            Why did this happen?
-          </button>
-        </>
+          {!showExplanation ? (
+            <button
+              type="button"
+              className="text-sm font-semibold text-tertiary transition hover:text-primary"
+              onClick={() => setShowExplanation(true)}
+            >
+              💡 Why did this happen?
+            </button>
+          ) : null}
+          {showExplanation ? <ExplanationPanel result={result} /> : null}
+        </div>
       ) : null}
-      {result && showExplanation ? <ExplanationPanel result={result} /> : null}
     </section>
   );
 }
