@@ -3,6 +3,7 @@ import { MissionShell } from "@/components/missions/MissionShell";
 import { TrustFallPlaySurface } from "@/components/missions/trust-fall/TrustFallPlaySurface";
 import { SharedWellPlaySurface } from "@/components/missions/shared-well/SharedWellPlaySurface";
 import { SkyHuntersPlaySurface } from "@/components/missions/sky-hunters/SkyHuntersPlaySurface";
+import { UltimatumPlaySurface } from "@/components/missions/take-it-or-leave-it/UltimatumPlaySurface";
 import { getMissionById } from "@/lib/mission-framework/registry";
 
 export default async function MissionPage({
@@ -58,6 +59,21 @@ export default async function MissionPage({
         explain={<p>Hawks incur high penalties from conflict; Doves slowly grow.</p>}
         futureUse={<p>Found in evolutionary biology and market entry strategies.</p>}
         tryNext={<p>Next, learn how to split a pot of gold in the Ultimatum game.</p>}
+      />
+    );
+  }
+
+  if (mission.id === "take-it-or-leave-it") {
+    return (
+      <MissionShell
+        title={mission.title}
+        concept={mission.concept}
+        story="You must divide a pot of 10 coins. The receiver can accept or reject."
+        playSurface={<UltimatumPlaySurface />}
+        result={<p>The offer is either accepted or both players get nothing.</p>}
+        explain={<p>Rejections are a costly punishment for unfairness.</p>}
+        futureUse={<p>Applies to salary negotiations and trade agreements.</p>}
+        tryNext={<p>Finally, uncover the winner's curse in the Blind Auction.</p>}
       />
     );
   }
