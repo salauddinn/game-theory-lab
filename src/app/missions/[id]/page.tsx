@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { MissionShell } from "@/components/missions/MissionShell";
 import { TrustFallPlaySurface } from "@/components/missions/trust-fall/TrustFallPlaySurface";
 import { SharedWellPlaySurface } from "@/components/missions/shared-well/SharedWellPlaySurface";
+import { SkyHuntersPlaySurface } from "@/components/missions/sky-hunters/SkyHuntersPlaySurface";
 import { getMissionById } from "@/lib/mission-framework/registry";
 
 export default async function MissionPage({
@@ -42,6 +43,21 @@ export default async function MissionPage({
         explain={<p>Everyone taking the maximum depletes the shared resource.</p>}
         futureUse={<p>This pattern appears in climate change and shared budgets.</p>}
         tryNext={<p>Advance to see how hawks and doves compete.</p>}
+      />
+    );
+  }
+
+  if (mission.id === "sky-hunters") {
+    return (
+      <MissionShell
+        title={mission.title}
+        concept={mission.concept}
+        story="Watch a population of aggressive Hawks and peaceful Doves compete."
+        playSurface={<SkyHuntersPlaySurface />}
+        result={<p>The simulation runs for the given generations.</p>}
+        explain={<p>Hawks incur high penalties from conflict; Doves slowly grow.</p>}
+        futureUse={<p>Found in evolutionary biology and market entry strategies.</p>}
+        tryNext={<p>Next, learn how to split a pot of gold in the Ultimatum game.</p>}
       />
     );
   }
