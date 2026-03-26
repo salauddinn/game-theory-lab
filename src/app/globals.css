@@ -3,22 +3,48 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: light;
-  --page-bg: #f7f1e6;
-  --ink: #1b1b18;
-  --panel: rgba(255, 250, 240, 0.82);
-  --accent: #a33a2b;
-  --accent-dark: #7f2519;
+  --bg: #0f172a;
+  --card: #1e293b;
+  --primary: #60a5fa;
+  --primary-bold: #3b82f6;
+  --secondary: #a78bfa;
+  --secondary-bold: #8b5cf6;
+  --tertiary: #7dd3fc;
+  --cooperate: #3b82f6;
+  --cooperate-end: #2563eb;
+  --defect: #f97316;
+  --defect-end: #ea580c;
+  --text: #f0f0ff;
+  --text-muted: rgba(255, 255, 255, 0.45);
+  --border: rgba(255, 255, 255, 0.08);
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+.light {
+  --bg: #f0f4ff;
+  --card: #ffffff;
+  --primary: #3b82f6;
+  --primary-bold: #2563eb;
+  --secondary: #8b5cf6;
+  --secondary-bold: #7c3aed;
+  --tertiary: #0ea5e9;
+  --cooperate: #2563eb;
+  --cooperate-end: #1d4ed8;
+  --defect: #ea580c;
+  --defect-end: #c2410c;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --border: #e2e8f0;
+  --glass: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.08);
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  background:
-    radial-gradient(circle at top left, rgba(163, 58, 43, 0.16), transparent 32%),
-    linear-gradient(180deg, #efe2ca 0%, var(--page-bg) 100%);
-  color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--text);
 }
 
 button,
@@ -26,13 +52,33 @@ select {
   font: inherit;
 }
 
-main {
-  position: relative;
+/* Gameplay animations */
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-section {
-  border: 1px solid rgba(27, 27, 24, 0.08);
-  border-radius: 24px;
-  background: var(--panel);
-  box-shadow: 0 20px 45px rgba(58, 34, 20, 0.08);
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fade-slide-up 300ms ease-out both;
+}
+
+.animate-slide-down {
+  animation: slide-down 250ms ease-out both;
 }

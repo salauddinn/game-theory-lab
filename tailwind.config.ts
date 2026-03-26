@@ -7,7 +7,19 @@ const config: Config = {
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        primary: "var(--primary)",
+        "primary-bold": "var(--primary-bold)",
+        secondary: "var(--secondary)",
+        "secondary-bold": "var(--secondary-bold)",
+        tertiary: "var(--tertiary)",
+        cooperate: "var(--cooperate)",
+        defect: "var(--defect)",
+        card: "var(--card)",
+        surface: "var(--bg)",
+      },
+    },
   },
   plugins: [],
 };
