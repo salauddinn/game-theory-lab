@@ -54,7 +54,7 @@ Step 4:      Add OpenAI API for AI Tutor (1 endpoint)
 - **User Profiles** — Save progress, track stats
 - **Global Leaderboards** — Ranked strategy competitions
 - **AI Tutor** — LLM-powered "why did this strategy win?" explanations
-- **Mobile App** — React Native (shares logic with web)
+- **Mo1bile App** — React Native (shares logic with web)
 - **Education Tools** — Classroom management, LMS integration
 - **Business Model** — Explore freemium once user base exists
 
