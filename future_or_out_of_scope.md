@@ -57,3 +57,145 @@ Step 4:      Add OpenAI API for AI Tutor (1 endpoint)
 - **Mobile App** — React Native (shares logic with web)
 - **Education Tools** — Classroom management, LMS integration
 - **Business Model** — Explore freemium once user base exists
+
+
+
+## Feature: Ethical Incentive Layer (Future)
+
+### Goal
+Extend the simulation engine to support optional ethical modifiers that adjust base payoffs.
+
+This layer should NOT replace the original game logic. It should act as an optional overlay.
+
+---
+
+### Core Concept
+Each action has:
+- Base payoff (game theory)
+- Ethical modifier (optional)
+
+Final score:
+finalPayoff = basePayoff + ethicalModifier
+
+---
+
+### Ethical Modifiers (v1)
+
+1. Cooperation Bonus
+- Reward agents when they cooperate
+- Encourages long-term collaboration
+
+2. Defection Penalty
+- Penalize agents for unfair behavior
+- Applies when agent defects
+
+3. Reputation System
+- Each agent has a reputation score
+- Cooperation increases reputation
+- Defection decreases reputation
+
+Future decisions can depend on reputation
+
+4. Long-Term Reward
+- Add delayed reward for consistent cooperation
+- Example: +X bonus after N cooperative rounds
+
+---
+
+### Config Options (UI)
+
+Add toggle:
+
+☑ Enable Ethical Incentives
+
+If enabled, show sliders:
+
+- Cooperation Bonus: [0 → 10]
+- Defection Penalty: [0 → -10]
+- Reputation Impact: [0 → 1]
+- Long-Term Reward: [0 → 10]
+
+---
+
+### Implementation Notes
+
+- Keep logic modular
+- Do NOT hardcode values
+- Ethical layer must be optional
+- Default behavior = no modifiers
+
+---
+
+### Code Design
+
+Create function:
+
+calculateFinalPayoff(basePayoff, action, agentState, config)
+
+Where:
+- action = "C" or "D"
+- agentState = { reputation, history }
+- config = ethical settings
+
+---
+
+### Example Logic
+
+if (action === "C"):
+  bonus = config.cooperationBonus
+else:
+  penalty = config.defectionPenalty
+
+final = basePayoff + bonus + penalty
+
+---
+
+### Reputation Update
+
+if (action === "C"):
+  reputation += 1
+else:
+  reputation -= 1
+
+Clamp reputation between [-10, 10]
+
+---
+
+### Long-Term Reward
+
+if last N moves are all "C":
+  add bonus
+
+---
+
+### UI Behavior
+
+- When OFF → standard game theory
+- When ON → modified outcomes
+
+---
+
+### Output Changes
+
+Show:
+
+- Ethical score contribution
+- Reputation graph
+- Comparison: with vs without ethical layer
+
+---
+
+### Constraints
+
+- Must not break base simulation
+- Must work with all agent types
+- Must be performant
+
+---
+
+### Future Extensions
+
+- Reputation-based agent decisions
+- Forgiveness strategies
+- Community enforcement (punishment systems)
+- Custom incentive profiles
