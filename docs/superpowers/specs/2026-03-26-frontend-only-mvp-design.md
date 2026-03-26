@@ -2,7 +2,25 @@
 
 Date: 2026-03-26
 Topic: Frontend-only MVP
-Status: Approved for planning
+Status: Implemented
+
+## Implementation Status
+
+This design has already been implemented in the current codebase as the homepage-first MVP.
+
+Implemented scope:
+- Homepage at `/` as the primary product surface
+- Hero intro with optional context accordion
+- Playable Prisoner's Dilemma round flow
+- Replay controls with switchable AI personalities
+- Round result card plus explanation panel
+- Future-concept mini-demo strip
+
+Still not implemented from broader product docs:
+- Missions flow and mission pages
+- Laboratory sandbox page
+- Glossary page
+- Multiplayer, accounts, leaderboards, backend systems
 
 ## Summary
 

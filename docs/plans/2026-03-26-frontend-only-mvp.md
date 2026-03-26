@@ -1,5 +1,7 @@
 # Frontend-Only MVP Implementation Plan
 
+> Historical note: this plan has already been executed. Treat it as implementation history for the shipped homepage MVP, not as an open task list.
+
 > **For Antigravity:** REQUIRED WORKFLOW: Use `.agent/workflows/execute-plan.md` to execute this plan in single-flow mode.
 
 **Goal:** Build a polished homepage-first GameTheoryLab MVP with an instant-play Prisoner's Dilemma tutorial, replayable AI personalities, round explanations, and isolated mini-demos for future concepts.

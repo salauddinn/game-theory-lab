@@ -1,5 +1,11 @@
 # 🎮 GameTheoryLab
 
+## 📍 Current Status
+- The frontend-only homepage MVP is already implemented in this repo.
+- The current live scope is a polished homepage-first Prisoner's Dilemma experience with replayable AI personalities, contextual explanations, and future-concept mini demos.
+- Multiplayer, missions, laboratory sandbox, accounts, leaderboards, and backend features remain future work.
+- `game_plan.md` should be treated as a product-direction document, not as an execution plan.
+
 ## 📌 Overview
 GameTheoryLab is an interactive web platform that allows users to simulate strategic decision-making scenarios using game theory. Users can configure agents, modify incentive systems, and observe how behaviors evolve over time.
 
@@ -131,12 +137,13 @@ Controls → Run → Charts → Insights
 
 ---
 
-# 📅 Plan (10 Days)
-Day 1–2: Engine  
-Day 3–4: Agents  
-Day 5–6: UI  
-Day 7–8: Charts  
-Day 9–10: Deploy  
+# 📅 Implementation Note
+The original 10-day MVP breakdown was used as an early framing tool. It is no longer the source of truth for project status because the frontend-only homepage MVP has already been implemented.
+
+Current documentation roles:
+- `docs/superpowers/specs/2026-03-26-frontend-only-mvp-design.md` = implemented MVP spec
+- `docs/plans/2026-03-26-frontend-only-mvp.md` = historical implementation plan
+- `game_plan.md` = product experience map / future direction
 
 ---
 

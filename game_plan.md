@@ -1,6 +1,8 @@
-# 🗺️ GameTheoryLab — Full Game Plan
+# 🗺️ GameTheoryLab — Product Experience Map
 
-> A complete picture of every game, what it teaches, and how users experience it.
+> A product-direction document describing the intended learning journey, future game concepts, and teaching approach.
+
+> This is not an execution plan or implementation checklist. The currently implemented scope is the homepage-first frontend-only MVP.
 
 ---
 

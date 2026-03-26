@@ -22,22 +22,22 @@
 }
 
 .light {
-  --bg: #f0f4ff;
-  --card: #ffffff;
-  --primary: #3b82f6;
-  --primary-bold: #2563eb;
-  --secondary: #8b5cf6;
-  --secondary-bold: #7c3aed;
-  --tertiary: #0ea5e9;
-  --cooperate: #2563eb;
-  --cooperate-end: #1d4ed8;
+  --bg: #edf6f7;
+  --card: #fbfeff;
+  --primary: #1d7fd8;
+  --primary-bold: #1666b0;
+  --secondary: #1fa6a4;
+  --secondary-bold: #178885;
+  --tertiary: #4aa8bf;
+  --cooperate: #1d7fd8;
+  --cooperate-end: #1666b0;
   --defect: #ea580c;
   --defect-end: #c2410c;
-  --text: #0f172a;
-  --text-muted: #475569;
-  --border: #e2e8f0;
-  --glass: rgba(255, 255, 255, 0.7);
-  --glass-border: rgba(0, 0, 0, 0.08);
+  --text: #10253a;
+  --text-muted: #4e677b;
+  --border: #cfe0e6;
+  --glass: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(73, 115, 140, 0.16);
 }
 
 body {
