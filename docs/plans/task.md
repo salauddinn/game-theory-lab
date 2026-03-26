@@ -11,4 +11,4 @@
 | Task 6: Implement Mission 4 Take It or Leave It | completed | Ultimatum engine, AI thresholds, mission play surface |
 | Task 7: Implement Mission 5 Blind Auction | completed | Auction engine, bidder agents, winner's-curse explanation flow |
 | Task 8: Add Mission Map, Glossary, and Lab Pages | completed | Campaign map, glossary route, lab route and controls |
-| Task 9: Add Cross-Product Animation, Mission Feedback, and Final Verification | in_progress | Motion polish, stronger mission actions, tests, production build |
+| Task 9: Add Cross-Product Animation, Mission Feedback, and Final Verification | completed | Motion polish, stronger mission actions, tests, production build |
