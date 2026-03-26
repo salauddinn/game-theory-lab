@@ -2,7 +2,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { ReactNode } from "react";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { AppNav } from "@/components/nav/AppNav";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -17,19 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.className}>
       <body>
-        <nav className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
-          <span className="text-lg font-extrabold text-primary">
-            🧪 GameTheoryLab
-          </span>
-          <div className="flex items-center gap-6">
-            <div className="flex gap-5 text-sm text-tertiary">
-              <span>Missions</span>
-              <span>Lab</span>
-              <span>Glossary</span>
-            </div>
-            <ThemeToggle />
-          </div>
-        </nav>
+        <AppNav />
         {children}
       </body>
     </html>
