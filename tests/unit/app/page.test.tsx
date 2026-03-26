@@ -2,29 +2,16 @@ import { render, screen } from "@testing-library/react";
 import HomePage from "@/app/page";
 
 describe("HomePage", () => {
-  it("renders the hero heading, accordion copy, and mini-demo section label", () => {
+  it("surfaces entry points to the campaign map and mission 1", () => {
     render(<HomePage />);
 
-    expect(
-      screen.getByRole("heading", { name: /play the prisoner's dilemma/i }),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByRole("button", { name: /what is this\?/i }),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByRole("heading", { name: /coming next in the lab/i }),
-    ).toBeInTheDocument();
-  });
-
-  it("renders the full MVP homepage structure", () => {
-    render(<HomePage />);
-
-    expect(
-      screen.getByRole("heading", { name: /play the prisoner's dilemma/i }),
-    ).toBeInTheDocument();
-    expect(
-      screen.getByRole("heading", { name: /coming next in the lab/i }),
-    ).toBeInTheDocument();
-    expect(screen.getByText(/shared resource crunch/i)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /start mission 1/i })).toHaveAttribute(
+      "href",
+      "/missions/trust-fall",
+    );
+    expect(screen.getByRole("link", { name: /jump to mission map/i })).toHaveAttribute(
+      "href",
+      "/missions",
+    );
   });
 });

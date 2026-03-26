@@ -1,5 +1,6 @@
 import { ReactNode } from "react";
 import { MissionPanel } from "./shared/MissionPanel";
+import { ResultRevealCard } from "./ResultRevealCard";
 
 type MissionShellProps = {
   title: string;
@@ -29,7 +30,7 @@ export function MissionShell({
         <p className="mt-3 text-[var(--text-muted)]">{story}</p>
       </MissionPanel>
       <MissionPanel title="Play">{playSurface}</MissionPanel>
-      <MissionPanel title="Result">{result}</MissionPanel>
+      <MissionPanel title="Result"><ResultRevealCard>{result}</ResultRevealCard></MissionPanel>
       <MissionPanel title="Explain">{explain}</MissionPanel>
       <MissionPanel title="Future Use">{futureUse}</MissionPanel>
       <MissionPanel title="Try This Next">{tryNext}</MissionPanel>

@@ -82,3 +82,31 @@ select {
 .animate-slide-down {
   animation: slide-down 250ms ease-out both;
 }
+
+@keyframes result-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes glow-sweep {
+  from {
+    box-shadow: 0 0 0 rgba(59, 130, 246, 0);
+  }
+  to {
+    box-shadow: 0 0 24px rgba(59, 130, 246, 0.25);
+  }
+}
+
+.animate-result-pop {
+  animation: result-pop 220ms ease-out both;
+}
+
+.animate-glow-sweep {
+  animation: glow-sweep 280ms ease-out both;
+}
