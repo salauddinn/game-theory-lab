@@ -9,6 +9,6 @@
 | Task 4: Implement Mission 2 The Shared Well | completed | Shared-well engine, agents, explanation flow, mission play surface |
 | Task 5: Implement Mission 3 Sky Hunters | completed | Hawk-Dove simulation engine, mission play surface, explanation flow |
 | Task 6: Implement Mission 4 Take It or Leave It | completed | Ultimatum engine, AI thresholds, mission play surface |
-| Task 7: Implement Mission 5 Blind Auction | in_progress | Auction engine, bidder agents, winner's-curse explanation flow |
-| Task 8: Add Mission Map, Glossary, and Lab Pages | not_started | Campaign map, glossary route, lab route and controls |
+| Task 7: Implement Mission 5 Blind Auction | completed | Auction engine, bidder agents, winner's-curse explanation flow |
+| Task 8: Add Mission Map, Glossary, and Lab Pages | in_progress | Campaign map, glossary route, lab route and controls |
 | Task 9: Add Cross-Product Animation, Mission Feedback, and Final Verification | not_started | Motion polish, stronger mission actions, tests, production build |
