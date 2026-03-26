@@ -2,23 +2,23 @@ import { IntroAccordion } from "./IntroAccordion";
 
 export function HeroIntro() {
   return (
-    <section className="grid gap-4 p-8 md:grid-cols-[1.4fr_0.8fr] md:items-start">
+    <section className="grid gap-6 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass)] p-8 backdrop-blur md:grid-cols-[1.4fr_0.8fr] md:items-start">
       <div className="space-y-4">
-        <p className="text-sm uppercase tracking-[0.3em] text-[var(--accent-dark)]">
-          Interrogation room simulation
+        <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
+          🔒 Interrogation room simulation
         </p>
-        <h1 className="max-w-2xl text-5xl font-semibold leading-tight">
-          Play the Prisoner&apos;s Dilemma before anyone explains it to you.
+        <h1 className="max-w-2xl text-4xl font-extrabold leading-tight">
+          Play the Prisoner&apos;s Dilemma before anyone explains it to you. 🎮
         </h1>
-        <p className="max-w-xl text-lg leading-8 text-black/75">
+        <p className="max-w-xl text-base leading-7 text-[var(--text-muted)]">
           Make one choice, see the consequence, then replay against different
           strategic personalities to feel why cooperation is fragile.
         </p>
       </div>
-      <div className="space-y-4 rounded-3xl bg-black/5 p-5">
+      <div className="space-y-4 rounded-xl bg-[var(--glass)] p-5 border border-[var(--glass-border)]">
         <button
           type="button"
-          className="w-full rounded-full bg-[var(--accent)] px-5 py-3 text-base font-medium text-white transition hover:bg-[var(--accent-dark)]"
+          className="w-full rounded-xl bg-gradient-to-r from-primary-bold to-primary px-5 py-3 text-sm font-bold text-white shadow-lg shadow-primary-bold/25 transition hover:shadow-primary-bold/40"
         >
           Start interrogation
         </button>
