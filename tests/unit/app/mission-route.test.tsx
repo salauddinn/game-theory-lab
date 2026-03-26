@@ -8,7 +8,7 @@ describe("Mission route", () => {
     });
 
     render(page);
-    expect(screen.getByText(/the trust fall/i)).toBeInTheDocument();
-    expect(screen.getByText(/prisoner's dilemma/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/the trust fall/i)[0]).toBeInTheDocument();
+    expect(screen.getAllByText(/prisoner's dilemma/i)[0]).toBeInTheDocument();
   });
 });

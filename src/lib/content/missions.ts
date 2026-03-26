@@ -7,7 +7,7 @@ export const missions: MissionSummary[] = [
     title: "The Trust Fall",
     concept: "Prisoner's Dilemma",
     path: "/missions/trust-fall",
-    blurb: "Betrayal feels safe, but repeated trust changes the game.",
+    blurb: "Two suspects, one choice: stay silent or betray. Learn why trust is risky — and why it still wins.",
   },
   {
     id: "shared-well",
@@ -15,7 +15,7 @@ export const missions: MissionSummary[] = [
     title: "The Shared Well",
     concept: "Tragedy of the Commons",
     path: "/missions/shared-well",
-    blurb: "Short-term greed can collapse a shared resource.",
+    blurb: "A village shares one well. Take too much and it runs dry. See why selfishness destroys shared resources.",
   },
   {
     id: "sky-hunters",
@@ -23,7 +23,7 @@ export const missions: MissionSummary[] = [
     title: "Sky Hunters",
     concept: "Hawk-Dove",
     path: "/missions/sky-hunters",
-    blurb: "Aggression wins sometimes, but pure aggression is unstable.",
+    blurb: "Hawks fight, Doves share. Watch a population evolve and discover why pure aggression can't last.",
   },
   {
     id: "take-it-or-leave-it",
@@ -31,7 +31,7 @@ export const missions: MissionSummary[] = [
     title: "Take It or Leave It",
     concept: "Ultimatum Game",
     path: "/missions/take-it-or-leave-it",
-    blurb: "Fairness changes what people will accept.",
+    blurb: "Split $10 with a stranger. If they reject your offer, you both get nothing. Would you accept $1?",
   },
   {
     id: "blind-auction",
@@ -39,6 +39,6 @@ export const missions: MissionSummary[] = [
     title: "Blind Auction",
     concept: "Auction Theory",
     path: "/missions/blind-auction",
-    blurb: "Winning can still be a mistake if you pay too much.",
+    blurb: "Bid on a painting you can't see. The highest bidder wins — but winning might be the worst outcome.",
   },
 ];

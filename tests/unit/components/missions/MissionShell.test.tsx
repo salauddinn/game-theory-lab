@@ -8,6 +8,7 @@ describe("MissionShell", () => {
         title="The Trust Fall"
         concept="Prisoner's Dilemma"
         story="Two suspects must decide whether to cooperate."
+        objective={<div data-testid="objective">Objective Content</div>}
         playSurface={<div data-testid="play-surface">Play Surface</div>}
         result={<div data-testid="result">Result Content</div>}
         explain={<div data-testid="explain">Explain Content</div>}
@@ -16,6 +17,7 @@ describe("MissionShell", () => {
       />,
     );
 
+    expect(screen.getByTestId("objective")).toBeInTheDocument();
     expect(screen.getByTestId("play-surface")).toBeInTheDocument();
     expect(screen.getByTestId("result")).toBeInTheDocument();
     expect(screen.getByTestId("explain")).toBeInTheDocument();
