@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { MissionShell } from "@/components/missions/MissionShell";
-import { TrustFallPlaySurface } from "@/components/missions/trust-fall/TrustFallPlaySurface";
+import { TrustFallArena } from "@/components/missions/trust-fall/TrustFallArena";
 import { SharedWellPlaySurface } from "@/components/missions/shared-well/SharedWellPlaySurface";
 import { SkyHuntersPlaySurface } from "@/components/missions/sky-hunters/SkyHuntersPlaySurface";
 import { UltimatumPlaySurface } from "@/components/missions/take-it-or-leave-it/UltimatumPlaySurface";
@@ -24,13 +24,11 @@ export default async function MissionPage({
 
   if (mission.id === "trust-fall") {
     return (
-      <MissionShell
+      <TrustFallArena
         title={mission.title}
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<TrustFallPlaySurface />}
-        result="Play a round to reveal the outcome."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
