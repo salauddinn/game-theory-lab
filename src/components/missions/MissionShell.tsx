@@ -1,5 +1,5 @@
 "use client";
-import { ReactNode, useState } from "react";
+import React, { ReactNode, useState } from "react";
 import { MissionPanel } from "./shared/MissionPanel";
 import { ResultRevealCard } from "./ResultRevealCard";
 
@@ -8,7 +8,7 @@ type MissionShellProps = {
   concept: string;
   story: ReactNode;
   objective: ReactNode;
-  playSurface: (onComplete: (summary: string) => void) => ReactNode;
+  playSurface: ReactNode;
   result: string;
   explain: ReactNode;
   futureUse: ReactNode;
@@ -26,10 +26,14 @@ export function MissionShell({
 
   const progressPct = Math.round(((step) / (STEPS - 1)) * 100);
 
-  const enrichedPlaySurface = playSurface((summary) => {
-    setResultSummary(summary);
-    setStep(2);
-  });
+  const enrichedPlaySurface = React.isValidElement(playSurface)
+    ? React.cloneElement(playSurface, {
+        onComplete: (summary: string) => {
+          setResultSummary(summary);
+          setStep(2);
+        },
+      } as any)
+    : playSurface;
 
   return (
     <main className="mx-auto flex max-w-2xl flex-col gap-6 px-6 py-8">

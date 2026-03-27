@@ -3,16 +3,21 @@ import { MissionShell } from "@/components/missions/MissionShell";
 
 describe("MissionShell", () => {
   it("starts on step 0 (story) and advances to step 1 on button click", () => {
-    // using the factory pattern for playSurface as outlined in plan
     render(
       <MissionShell
         title="The Trust Fall"
         concept="Prisoner's Dilemma"
         story={<p data-testid="story">Two suspects.</p>}
         objective={<p>Choose your move.</p>}
-        playSurface={(onComplete) => (
-          <button onClick={() => onComplete("You cooperated")} data-testid="play-btn">Play</button>
-        )}
+        playSurface={
+          <button 
+            data-testid="play-btn" 
+            // The shell will inject onComplete via cloneElement, so we can mock/call it if present
+            {...({ onClick: function(this: any) { this.onComplete?.("You cooperated"); } } as any)}
+          >
+            Play
+          </button>
+        }
         result="Default result text."
         explain={<p data-testid="explain">Explanation.</p>}
         futureUse={<p data-testid="future-use">Future use.</p>}

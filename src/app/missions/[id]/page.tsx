@@ -29,7 +29,7 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={(onComplete) => <TrustFallPlaySurface onComplete={onComplete} />}
+        playSurface={<TrustFallPlaySurface />}
         result="Play a round to reveal the outcome."
         explain={content.explain}
         futureUse={content.futureUse}
@@ -45,7 +45,7 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={(onComplete) => <SharedWellPlaySurface onComplete={onComplete} />}
+        playSurface={<SharedWellPlaySurface />}
         result="The well level will change based on total extraction."
         explain={content.explain}
         futureUse={content.futureUse}
@@ -61,7 +61,7 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={(onComplete) => <SkyHuntersPlaySurface onComplete={onComplete} />}
+        playSurface={<SkyHuntersPlaySurface />}
         result="The simulation will run for the given generations."
         explain={content.explain}
         futureUse={content.futureUse}
@@ -77,7 +77,7 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={(onComplete) => <UltimatumPlaySurface onComplete={onComplete} />}
+        playSurface={<UltimatumPlaySurface />}
         result="The offer will be accepted or both players get nothing."
         explain={content.explain}
         futureUse={content.futureUse}
@@ -93,7 +93,7 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={(onComplete) => <BlindAuctionPlaySurface onComplete={onComplete} />}
+        playSurface={<BlindAuctionPlaySurface />}
         result="The highest bid will resolve the auction and award profit."
         explain={content.explain}
         futureUse={content.futureUse}
