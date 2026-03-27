@@ -3,10 +3,12 @@
 import Link from "next/link";
 import { PrisonersDilemmaGame } from "@/components/home/PrisonersDilemmaGame";
 
-export function TrustFallPlaySurface() {
+type Props = { onComplete?: (summary: string) => void };
+
+export function TrustFallPlaySurface({ onComplete }: Props) {
   return (
     <div className="space-y-4">
-      <PrisonersDilemmaGame />
+      <PrisonersDilemmaGame onRoundComplete={onComplete} />
       <Link href="/missions/shared-well" className="text-sm font-semibold text-tertiary">
         Advance to Mission 2
       </Link>

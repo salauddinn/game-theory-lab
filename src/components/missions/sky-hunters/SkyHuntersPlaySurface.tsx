@@ -3,13 +3,17 @@
 import { useState } from "react";
 import { simulateSkyHunters } from "@/lib/games/sky-hunters/engine";
 
-export function SkyHuntersPlaySurface() {
+type Props = { onComplete?: (summary: string) => void };
+
+export function SkyHuntersPlaySurface({ onComplete }: Props) {
   const [summary, setSummary] = useState("Set a starting mix and run the flock.");
 
   function run() {
     const result = simulateSkyHunters({ hawks: 60, doves: 40, generations: 12 });
     const last = result.snapshots.at(-1);
-    setSummary(`After ${result.snapshots.length} generations: Hawks ${last?.hawks}, Doves ${last?.doves}.`);
+    const msg = `After ${result.snapshots.length} generations: Hawks ${last?.hawks}, Doves ${last?.doves}.`;
+    setSummary(msg);
+    onComplete?.(msg);
   }
 
   return (

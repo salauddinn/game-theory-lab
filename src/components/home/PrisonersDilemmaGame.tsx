@@ -10,7 +10,11 @@ import { ReplayPanel } from "./ReplayPanel";
 import { RoundControls } from "./RoundControls";
 import { RoundResultCard } from "./RoundResultCard";
 
-export function PrisonersDilemmaGame() {
+export function PrisonersDilemmaGame({
+  onRoundComplete,
+}: {
+  onRoundComplete?: (summary: string) => void;
+} = {}) {
   const strategies = useMemo(() => createStrategyMap(), []);
   const [selectedStrategy, setSelectedStrategy] =
     useState<StrategyKey>("always-cooperate");
@@ -34,6 +38,7 @@ export function PrisonersDilemmaGame() {
     setPreviousPlayerMove(playerMove);
     setResult(nextResult);
     setShowExplanation(false);
+    onRoundComplete?.(nextResult.resultSummary);
   }
 
   function resetRound() {

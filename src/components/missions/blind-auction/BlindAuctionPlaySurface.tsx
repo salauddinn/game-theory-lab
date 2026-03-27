@@ -3,8 +3,11 @@
 import { useState } from "react";
 import { resolveBlindAuctionRound } from "@/lib/games/blind-auction/engine";
 
-export function BlindAuctionPlaySurface() {
+type Props = { onComplete?: (summary: string) => void };
+
+export function BlindAuctionPlaySurface({ onComplete }: Props) {
   const [summary, setSummary] = useState("Your private value is 82. Place a bid.");
+  const [played, setPlayed] = useState(false);
 
   function bid(amount: number) {
     const result = resolveBlindAuctionRound({
@@ -13,9 +16,12 @@ export function BlindAuctionPlaySurface() {
       aiBids: [58, 65, 71],
     });
 
-    setSummary(
-      `${result.outcomeLabel}. Highest bid ${result.highestBid}. Profit ${result.profit}.`,
-    );
+    const msg = `${result.outcomeLabel}. Highest bid ${result.highestBid}. Profit ${result.profit}.`;
+    setSummary(msg);
+    if (!played) {
+      setPlayed(true);
+      onComplete?.(msg);
+    }
   }
 
   return (

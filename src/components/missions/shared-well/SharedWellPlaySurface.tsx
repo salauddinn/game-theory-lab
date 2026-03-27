@@ -3,9 +3,12 @@
 import { useState } from "react";
 import { resolveSharedWellRound } from "@/lib/games/shared-well/engine";
 
-export function SharedWellPlaySurface() {
+type Props = { onComplete?: (summary: string) => void };
+
+export function SharedWellPlaySurface({ onComplete }: Props) {
   const [wellLevel, setWellLevel] = useState(80);
   const [lastOutcome, setLastOutcome] = useState("Choose how much water to take.");
+  const [played, setPlayed] = useState(false);
 
   function playRound(playerTake: number) {
     const result = resolveSharedWellRound({
@@ -15,7 +18,12 @@ export function SharedWellPlaySurface() {
     });
 
     setWellLevel(result.nextWellLevel);
-    setLastOutcome(`${result.outcomeLabel}: the well is now at ${result.nextWellLevel}%.`);
+    const msg = `${result.outcomeLabel}: the well is now at ${result.nextWellLevel}%.`;
+    setLastOutcome(msg);
+    if (!played) {
+      setPlayed(true);
+      onComplete?.(msg);
+    }
   }
 
   return (

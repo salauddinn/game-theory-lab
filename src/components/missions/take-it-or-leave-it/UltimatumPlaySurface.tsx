@@ -3,8 +3,11 @@
 import { useState } from "react";
 import { resolveUltimatumOffer } from "@/lib/games/take-it-or-leave-it/engine";
 
-export function UltimatumPlaySurface() {
+type Props = { onComplete?: (summary: string) => void };
+
+export function UltimatumPlaySurface({ onComplete }: Props) {
   const [summary, setSummary] = useState("Choose the split you want to offer.");
+  const [played, setPlayed] = useState(false);
 
   function sendOffer(amount: number) {
     const result = resolveUltimatumOffer({
@@ -13,11 +16,15 @@ export function UltimatumPlaySurface() {
       minimumAcceptable: 3,
     });
 
-    setSummary(
-      result.accepted
-        ? `Accepted. You keep ${result.playerPayoff} and the opponent gets ${result.aiPayoff}.`
-        : "Rejected. The offer felt unfair, so both sides got 0.",
-    );
+    const msg = result.accepted
+      ? `Accepted. You keep ${result.playerPayoff} and the opponent gets ${result.aiPayoff}.`
+      : "Rejected. The offer felt unfair, so both sides got 0.";
+
+    setSummary(msg);
+    if (!played) {
+      setPlayed(true);
+      onComplete?.(msg);
+    }
   }
 
   return (
