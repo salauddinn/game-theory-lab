@@ -29,8 +29,8 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<TrustFallPlaySurface />}
-        result={content.result("Play a round to reveal the outcome.")}
+        playSurface={(onComplete) => <TrustFallPlaySurface onComplete={onComplete} />}
+        result="Play a round to reveal the outcome."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -45,8 +45,8 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<SharedWellPlaySurface />}
-        result={content.result("The well level will change based on total extraction.")}
+        playSurface={(onComplete) => <SharedWellPlaySurface onComplete={onComplete} />}
+        result="The well level will change based on total extraction."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -61,8 +61,8 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<SkyHuntersPlaySurface />}
-        result={content.result("The simulation will run for the given generations.")}
+        playSurface={(onComplete) => <SkyHuntersPlaySurface onComplete={onComplete} />}
+        result="The simulation will run for the given generations."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -77,8 +77,8 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<UltimatumPlaySurface />}
-        result={content.result("The offer will be accepted or both players get nothing.")}
+        playSurface={(onComplete) => <UltimatumPlaySurface onComplete={onComplete} />}
+        result="The offer will be accepted or both players get nothing."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -93,8 +93,8 @@ export default async function MissionPage({
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<BlindAuctionPlaySurface />}
-        result={content.result("The highest bid will resolve the auction and award profit.")}
+        playSurface={(onComplete) => <BlindAuctionPlaySurface onComplete={onComplete} />}
+        result="The highest bid will resolve the auction and award profit."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
