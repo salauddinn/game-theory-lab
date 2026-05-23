@@ -4,8 +4,12 @@ import { SharedWellArena } from "@/components/missions/shared-well/SharedWellAre
 import { SkyHuntersArena } from "@/components/missions/sky-hunters/SkyHuntersArena";
 import { UltimatumArena } from "@/components/missions/take-it-or-leave-it/UltimatumArena";
 import { BlindAuctionArena } from "@/components/missions/blind-auction/BlindAuctionArena";
-import { getMissionById } from "@/lib/mission-framework/registry";
+import { getMissionById, missionRegistry } from "@/lib/mission-framework/registry";
 import { missionContentData } from "@/lib/content/missionContent";
+
+export function generateStaticParams() {
+  return missionRegistry.map((mission) => ({ id: mission.id }));
+}
 
 export default async function MissionPage({
   params,

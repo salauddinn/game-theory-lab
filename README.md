@@ -1,6 +1,13 @@
 # 🎮 Game Theory Lab
 
+[![Deploy to GitHub Pages](https://github.com/salauddinn/game-theory-lab/actions/workflows/deploy.yml/badge.svg)](https://github.com/salauddinn/game-theory-lab/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev/)
+
 An interactive web platform designed to make game theory as addictive and intuitive as a strategy game. By transforming complex mathematical concepts into a **play-first** experience, users can explore human dilemmas, discover invisible incentives, and learn through doing.
+
+**🔗 Live Demo:** [salauddinn.github.io/game-theory-lab](https://salauddinn.github.io/game-theory-lab/)
 
 ![Game Theory Lab Preview](./public/screenshots/home.png)
 
@@ -17,14 +24,14 @@ An interactive web platform designed to make game theory as addictive and intuit
 The project is entirely frontend-driven (React 19 + Next.js App Router), requiring no backend setup for the core experience.
 
 ### Prerequisites
-- Node.js (v18+)
-- npm
+- Node.js 20.19+
+- npm 10+
 
 ### Installation
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/game-theory-lab.git
+   git clone https://github.com/salauddinn/game-theory-lab.git
    cd game-theory-lab
    ```
 
@@ -45,8 +52,19 @@ The project is entirely frontend-driven (React 19 + Next.js App Router), requiri
 - **Framework:** [Next.js 15 (App Router)](https://nextjs.org/)
 - **UI Library:** [React 19](https://react.dev/)
 - **Styling:** [Tailwind CSS 3](https://tailwindcss.com/) + CSS Modules/Variables for robust themes
-- **Charts:** [Recharts](https://recharts.org/)
 - **Testing:** [Vitest](https://vitest.dev/) & React Testing Library
+
+## 🚢 Deployment
+
+The site is deployed automatically to **GitHub Pages** on every push to `main` via the workflow in [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml).
+
+To enable Pages on a fork: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+To produce a local static build:
+
+```bash
+npm run build   # outputs to ./out
+```
 
 ## 🧪 Running Tests
 
@@ -79,7 +97,7 @@ The current version represents a complete "Frontend-Only MVP". Planned future ex
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check out the [issues page](https://github.com/your-username/game-theory-lab/issues) if you'd like to help expand the lab.
+Contributions, issues, and feature requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [issues page](https://github.com/salauddinn/game-theory-lab/issues) if you'd like to help expand the lab.
 
 ## ☕ Support the Project
 
