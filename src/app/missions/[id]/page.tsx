@@ -1,10 +1,9 @@
 import { notFound } from "next/navigation";
-import { MissionShell } from "@/components/missions/MissionShell";
 import { TrustFallArena } from "@/components/missions/trust-fall/TrustFallArena";
-import { SharedWellPlaySurface } from "@/components/missions/shared-well/SharedWellPlaySurface";
-import { SkyHuntersPlaySurface } from "@/components/missions/sky-hunters/SkyHuntersPlaySurface";
-import { UltimatumPlaySurface } from "@/components/missions/take-it-or-leave-it/UltimatumPlaySurface";
-import { BlindAuctionPlaySurface } from "@/components/missions/blind-auction/BlindAuctionPlaySurface";
+import { SharedWellArena } from "@/components/missions/shared-well/SharedWellArena";
+import { SkyHuntersArena } from "@/components/missions/sky-hunters/SkyHuntersArena";
+import { UltimatumArena } from "@/components/missions/take-it-or-leave-it/UltimatumArena";
+import { BlindAuctionArena } from "@/components/missions/blind-auction/BlindAuctionArena";
 import { getMissionById } from "@/lib/mission-framework/registry";
 import { missionContentData } from "@/lib/content/missionContent";
 
@@ -38,13 +37,11 @@ export default async function MissionPage({
 
   if (mission.id === "shared-well") {
     return (
-      <MissionShell
+      <SharedWellArena
         title={mission.title}
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<SharedWellPlaySurface />}
-        result="The well level will change based on total extraction."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -54,13 +51,11 @@ export default async function MissionPage({
 
   if (mission.id === "sky-hunters") {
     return (
-      <MissionShell
+      <SkyHuntersArena
         title={mission.title}
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<SkyHuntersPlaySurface />}
-        result="The simulation will run for the given generations."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -70,13 +65,11 @@ export default async function MissionPage({
 
   if (mission.id === "take-it-or-leave-it") {
     return (
-      <MissionShell
+      <UltimatumArena
         title={mission.title}
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<UltimatumPlaySurface />}
-        result="The offer will be accepted or both players get nothing."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
@@ -86,13 +79,11 @@ export default async function MissionPage({
 
   if (mission.id === "blind-auction") {
     return (
-      <MissionShell
+      <BlindAuctionArena
         title={mission.title}
         concept={mission.concept}
         story={content.story}
         objective={content.objective}
-        playSurface={<BlindAuctionPlaySurface />}
-        result="The highest bid will resolve the auction and award profit."
         explain={content.explain}
         futureUse={content.futureUse}
         tryNext={content.tryNext}
