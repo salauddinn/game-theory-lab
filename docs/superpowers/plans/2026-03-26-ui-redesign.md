@@ -1,6 +1,6 @@
 # UI Redesign — Blue-Led Trio Theme Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Redesign the GameTheoryLab homepage from unstyled parchment/serif to a modern dark playful UI with blue-violet-sky-blue color system, glassmorphism, dark/light mode, and gameplay animations.
 
@@ -38,7 +38,7 @@
 - Modify: `src/app/globals.css`
 - Modify: `tailwind.config.ts`
 
-- [ ] **Step 1: Replace globals.css with new theme variables and body styles**
+- [x] **Step 1: Replace globals.css with new theme variables and body styles**
 
 Replace the entire contents of `src/app/globals.css` with:
 
@@ -129,7 +129,7 @@ select {
 }
 ```
 
-- [ ] **Step 2: Update tailwind.config.ts**
+- [x] **Step 2: Update tailwind.config.ts**
 
 Replace the entire contents of `tailwind.config.ts` with:
 
@@ -163,12 +163,12 @@ const config: Config = {
 export default config;
 ```
 
-- [ ] **Step 3: Verify the app still builds**
+- [x] **Step 3: Verify the app still builds**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds (page will look broken — that's fine, we'll fix components next)
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 git add src/app/globals.css tailwind.config.ts
@@ -184,7 +184,7 @@ git commit -m "feat: add Blue-Led Trio theme variables and tailwind config"
 - Modify: `src/app/layout.tsx`
 - Modify: `src/app/page.tsx`
 
-- [ ] **Step 1: Create ThemeToggle component**
+- [x] **Step 1: Create ThemeToggle component**
 
 Create `src/components/ThemeToggle.tsx`:
 
@@ -229,7 +229,7 @@ export function ThemeToggle() {
 }
 ```
 
-- [ ] **Step 2: Update layout.tsx with Inter font and navbar**
+- [x] **Step 2: Update layout.tsx with Inter font and navbar**
 
 Replace the entire contents of `src/app/layout.tsx` with:
 
@@ -273,7 +273,7 @@ export default function RootLayout({
 }
 ```
 
-- [ ] **Step 3: Update page.tsx spacing**
+- [x] **Step 3: Update page.tsx spacing**
 
 Replace the entire contents of `src/app/page.tsx` with:
 
@@ -293,12 +293,12 @@ export default function HomePage() {
 }
 ```
 
-- [ ] **Step 4: Verify the app builds and navbar renders**
+- [x] **Step 4: Verify the app builds and navbar renders**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add src/components/ThemeToggle.tsx src/app/layout.tsx src/app/page.tsx
@@ -313,7 +313,7 @@ git commit -m "feat: add Inter font, navbar with ThemeToggle, update page spacin
 - Modify: `src/components/home/HeroIntro.tsx`
 - Modify: `src/components/home/IntroAccordion.tsx`
 
-- [ ] **Step 1: Restyle HeroIntro**
+- [x] **Step 1: Restyle HeroIntro**
 
 Replace the entire contents of `src/components/home/HeroIntro.tsx` with:
 
@@ -349,7 +349,7 @@ export function HeroIntro() {
 }
 ```
 
-- [ ] **Step 2: Restyle IntroAccordion**
+- [x] **Step 2: Restyle IntroAccordion**
 
 Replace the entire contents of `src/components/home/IntroAccordion.tsx` with:
 
@@ -381,12 +381,12 @@ export function IntroAccordion() {
 }
 ```
 
-- [ ] **Step 3: Verify build**
+- [x] **Step 3: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 git add src/components/home/HeroIntro.tsx src/components/home/IntroAccordion.tsx
@@ -400,7 +400,7 @@ git commit -m "feat: restyle HeroIntro and IntroAccordion with Blue-Led theme"
 **Files:**
 - Modify: `src/components/home/RoundControls.tsx`
 
-- [ ] **Step 1: Restyle RoundControls with gradient buttons**
+- [x] **Step 1: Restyle RoundControls with gradient buttons**
 
 Replace the entire contents of `src/components/home/RoundControls.tsx` with:
 
@@ -437,12 +437,12 @@ export function RoundControls({
 }
 ```
 
-- [ ] **Step 2: Verify build**
+- [x] **Step 2: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add src/components/home/RoundControls.tsx
@@ -456,7 +456,7 @@ git commit -m "feat: style RoundControls with gradient cooperate/defect buttons"
 **Files:**
 - Modify: `src/components/home/ReplayPanel.tsx`
 
-- [ ] **Step 1: Restyle ReplayPanel as inline bar**
+- [x] **Step 1: Restyle ReplayPanel as inline bar**
 
 Replace the entire contents of `src/components/home/ReplayPanel.tsx` with:
 
@@ -504,12 +504,12 @@ export function ReplayPanel({
 }
 ```
 
-- [ ] **Step 2: Verify build**
+- [x] **Step 2: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add src/components/home/ReplayPanel.tsx
@@ -523,7 +523,7 @@ git commit -m "feat: style ReplayPanel as glassmorphism inline bar"
 **Files:**
 - Modify: `src/components/home/RoundResultCard.tsx`
 
-- [ ] **Step 1: Restyle RoundResultCard with glassmorphism and fade-in animation**
+- [x] **Step 1: Restyle RoundResultCard with glassmorphism and fade-in animation**
 
 Replace the entire contents of `src/components/home/RoundResultCard.tsx` with:
 
@@ -565,12 +565,12 @@ export function RoundResultCard({ result }: { result: RoundResult }) {
 }
 ```
 
-- [ ] **Step 2: Verify build**
+- [x] **Step 2: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add src/components/home/RoundResultCard.tsx
@@ -584,7 +584,7 @@ git commit -m "feat: style RoundResultCard with glassmorphism and fade-in animat
 **Files:**
 - Modify: `src/components/home/ExplanationPanel.tsx`
 
-- [ ] **Step 1: Restyle ExplanationPanel with bullet points and slide-down**
+- [x] **Step 1: Restyle ExplanationPanel with bullet points and slide-down**
 
 Replace the entire contents of `src/components/home/ExplanationPanel.tsx` with:
 
@@ -629,12 +629,12 @@ export function ExplanationPanel({ result }: { result: RoundResult }) {
 }
 ```
 
-- [ ] **Step 2: Verify build**
+- [x] **Step 2: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add src/components/home/ExplanationPanel.tsx
@@ -648,7 +648,7 @@ git commit -m "feat: style ExplanationPanel with colored bullets and slide-down 
 **Files:**
 - Modify: `src/components/home/PrisonersDilemmaGame.tsx`
 
-- [ ] **Step 1: Add section padding, gap, and restyle the "why" button**
+- [x] **Step 1: Add section padding, gap, and restyle the "why" button**
 
 Replace the entire contents of `src/components/home/PrisonersDilemmaGame.tsx` with:
 
@@ -727,12 +727,12 @@ export function PrisonersDilemmaGame() {
 }
 ```
 
-- [ ] **Step 2: Verify build**
+- [x] **Step 2: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add src/components/home/PrisonersDilemmaGame.tsx
@@ -746,7 +746,7 @@ git commit -m "feat: add section spacing and inline 'why' button to game compone
 **Files:**
 - Modify: `src/components/home/MiniDemoStrip.tsx`
 
-- [ ] **Step 1: Restyle MiniDemoStrip with glassmorphism cards and emojis**
+- [x] **Step 1: Restyle MiniDemoStrip with glassmorphism cards and emojis**
 
 Replace the entire contents of `src/components/home/MiniDemoStrip.tsx` with:
 
@@ -808,12 +808,12 @@ export function MiniDemoStrip() {
 }
 ```
 
-- [ ] **Step 2: Verify build**
+- [x] **Step 2: Verify build**
 
 Run: `npx next build 2>&1 | tail -5`
 Expected: Build succeeds
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add src/components/home/MiniDemoStrip.tsx
@@ -824,17 +824,17 @@ git commit -m "feat: restyle MiniDemoStrip with glassmorphism and color-coded ca
 
 ### Task 10: Final Verification & Visual Check
 
-- [ ] **Step 1: Run full build**
+- [x] **Step 1: Run full build**
 
 Run: `npx next build 2>&1 | tail -10`
 Expected: Build succeeds with no errors
 
-- [ ] **Step 2: Run existing tests**
+- [x] **Step 2: Run existing tests**
 
 Run: `npx vitest run 2>&1 | tail -20`
 Expected: All existing tests pass
 
-- [ ] **Step 3: Start dev server and visually verify**
+- [x] **Step 3: Start dev server and visually verify**
 
 Run: `npx next dev &`
 Check: Open http://localhost:3000 and verify:
@@ -849,7 +849,7 @@ Check: Open http://localhost:3000 and verify:
 - Mini demo cards show 3 color-coded glassmorphism cards
 - Clicking 🌙 switches to light mode, persists on reload
 
-- [ ] **Step 4: Final commit**
+- [x] **Step 4: Final commit**
 
 ```bash
 git add -A

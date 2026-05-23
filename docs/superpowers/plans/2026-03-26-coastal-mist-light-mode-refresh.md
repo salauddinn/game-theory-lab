@@ -1,6 +1,6 @@
 # Coastal Mist Light Mode Refresh Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Refresh the existing light mode so it keeps soft, easy-on-the-eyes surfaces while replacing the purple accent system with calmer blue-and-teal accents.
 
@@ -28,7 +28,7 @@
 - Modify: none
 - Test: `tests/unit/app/globals-theme.test.ts`
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `tests/unit/app/globals-theme.test.ts` with:
 
@@ -84,7 +84,7 @@ describe("theme tokens", () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `npx vitest run tests/unit/app/globals-theme.test.ts`
 
@@ -98,7 +98,7 @@ Expected: FAIL because the current `.light` block still contains the older blue/
 - Modify: `src/app/globals.css`
 - Test: `tests/unit/app/globals-theme.test.ts`
 
-- [ ] **Step 1: Update only the `.light` CSS variable block**
+- [x] **Step 1: Update only the `.light` CSS variable block**
 
 Replace the current `.light` block in `src/app/globals.css` with:
 
@@ -123,19 +123,19 @@ Replace the current `.light` block in `src/app/globals.css` with:
 }
 ```
 
-- [ ] **Step 2: Run the targeted regression test**
+- [x] **Step 2: Run the targeted regression test**
 
 Run: `npx vitest run tests/unit/app/globals-theme.test.ts`
 
 Expected: PASS with both tests green.
 
-- [ ] **Step 3: Run the full automated test suite**
+- [x] **Step 3: Run the full automated test suite**
 
 Run: `npm test -- --run`
 
 Expected: PASS with the existing component and game-logic tests still green.
 
-- [ ] **Step 4: Verify the theme manually in the browser**
+- [x] **Step 4: Verify the theme manually in the browser**
 
 Run: `npm run dev`
 
@@ -147,7 +147,7 @@ Manual checks:
 - Confirm teal replaces purple in supporting accents
 - Confirm orange defect actions remain clearly distinguishable against the softened light surfaces
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add src/app/globals.css tests/unit/app/globals-theme.test.ts

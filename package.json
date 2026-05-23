@@ -1,7 +1,17 @@
 {
   "name": "game-theory-lab",
   "version": "0.1.0",
-  "private": true,
+  "description": "An interactive web application for exploring, simulating, and learning about Game Theory concepts.",
+  "keywords": [
+    "game-theory",
+    "simulation",
+    "education",
+    "nextjs",
+    "react",
+    "prisoners-dilemma"
+  ],
+  "author": "Open Source Contributor",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

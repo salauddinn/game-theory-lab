@@ -1,6 +1,6 @@
 # Mission Arena Foundation + Trust Fall Rewrite Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Replace the rigid Trust Fall wizard with a continuous mission arena that teaches repeated Prisoner's Dilemma through a five-round Tit-for-Tat run and reusable shared UI pieces.
 
@@ -37,7 +37,7 @@
 - Create: `src/lib/games/prisoners-dilemma/session.ts`
 - Create: `tests/unit/lib/games/prisoners-dilemma/session.test.ts`
 
-- [ ] **Step 1: Write the failing session tests**
+- [x] **Step 1: Write the failing session tests**
 
 Create `tests/unit/lib/games/prisoners-dilemma/session.test.ts`:
 
@@ -105,12 +105,12 @@ describe("trust-fall session helpers", () => {
 });
 ```
 
-- [ ] **Step 2: Run the session test to verify it fails**
+- [x] **Step 2: Run the session test to verify it fails**
 
 Run: `npx vitest run tests/unit/lib/games/prisoners-dilemma/session.test.ts`
 Expected: FAIL with a module resolution error for `@/lib/games/prisoners-dilemma/session`
 
-- [ ] **Step 3: Implement the session helper**
+- [x] **Step 3: Implement the session helper**
 
 Create `src/lib/games/prisoners-dilemma/session.ts`:
 
@@ -201,12 +201,12 @@ export function playTrustFallRound(
 }
 ```
 
-- [ ] **Step 4: Run the session test to verify it passes**
+- [x] **Step 4: Run the session test to verify it passes**
 
 Run: `npx vitest run tests/unit/lib/games/prisoners-dilemma/session.test.ts`
 Expected: PASS with 3 passing tests
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add src/lib/games/prisoners-dilemma/session.ts tests/unit/lib/games/prisoners-dilemma/session.test.ts
@@ -223,7 +223,7 @@ git commit -m "feat: add trust fall session helpers"
 - Create: `src/components/missions/shared/RoundHistory.tsx`
 - Create: `tests/unit/components/missions/MissionArenaShell.test.tsx`
 
-- [ ] **Step 1: Write the failing shell test**
+- [x] **Step 1: Write the failing shell test**
 
 Create `tests/unit/components/missions/MissionArenaShell.test.tsx`:
 
@@ -279,12 +279,12 @@ describe("MissionArenaShell", () => {
 });
 ```
 
-- [ ] **Step 2: Run the shell test to verify it fails**
+- [x] **Step 2: Run the shell test to verify it fails**
 
 Run: `npx vitest run tests/unit/components/missions/MissionArenaShell.test.tsx`
 Expected: FAIL with a module resolution error for `@/components/missions/MissionArenaShell`
 
-- [ ] **Step 3: Create the shared arena components**
+- [x] **Step 3: Create the shared arena components**
 
 Create `src/components/missions/shared/SystemStateCard.tsx`:
 
@@ -423,12 +423,12 @@ export function MissionArenaShell({
 }
 ```
 
-- [ ] **Step 4: Run the shell test to verify it passes**
+- [x] **Step 4: Run the shell test to verify it passes**
 
 Run: `npx vitest run tests/unit/components/missions/MissionArenaShell.test.tsx`
 Expected: PASS with 1 passing test
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add src/components/missions/MissionArenaShell.tsx src/components/missions/shared/SystemStateCard.tsx src/components/missions/shared/RoundHistory.tsx tests/unit/components/missions/MissionArenaShell.test.tsx
@@ -445,7 +445,7 @@ git commit -m "feat: add mission arena shell"
 - Create: `tests/unit/components/missions/trust-fall/TrustFallArena.test.tsx`
 - Modify: `tests/unit/app/mission-route.test.tsx`
 
-- [ ] **Step 1: Write the failing Trust Fall interaction test**
+- [x] **Step 1: Write the failing Trust Fall interaction test**
 
 Create `tests/unit/components/missions/trust-fall/TrustFallArena.test.tsx`:
 
@@ -501,12 +501,12 @@ describe("Mission route", () => {
 });
 ```
 
-- [ ] **Step 2: Run the Trust Fall tests to verify they fail**
+- [x] **Step 2: Run the Trust Fall tests to verify they fail**
 
 Run: `npx vitest run tests/unit/components/missions/trust-fall/TrustFallArena.test.tsx tests/unit/app/mission-route.test.tsx`
 Expected: FAIL with a module resolution error for `@/components/missions/trust-fall/TrustFallArena`
 
-- [ ] **Step 3: Implement the Trust Fall arena and wire the route**
+- [x] **Step 3: Implement the Trust Fall arena and wire the route**
 
 Create `src/components/missions/trust-fall/TrustFallArena.tsx`:
 
@@ -683,12 +683,12 @@ import { TrustFallArena } from "@/components/missions/trust-fall/TrustFallArena"
   }
 ```
 
-- [ ] **Step 4: Run the Trust Fall tests to verify they pass**
+- [x] **Step 4: Run the Trust Fall tests to verify they pass**
 
 Run: `npx vitest run tests/unit/components/missions/trust-fall/TrustFallArena.test.tsx tests/unit/app/mission-route.test.tsx`
 Expected: PASS with 2 passing tests
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add src/components/missions/trust-fall/TrustFallArena.tsx src/app/missions/[id]/page.tsx tests/unit/components/missions/trust-fall/TrustFallArena.test.tsx tests/unit/app/mission-route.test.tsx
@@ -707,7 +707,7 @@ git commit -m "feat: redesign trust fall mission flow"
 - Test: `tests/unit/components/home/PrisonersDilemmaGame.test.tsx`
 - Test: `tests/unit/app/page.test.tsx`
 
-- [ ] **Step 1: Run the targeted regression suite**
+- [x] **Step 1: Run the targeted regression suite**
 
 Run:
 
@@ -723,12 +723,12 @@ npx vitest run \
 
 Expected: PASS with all targeted mission and homepage tests green
 
-- [ ] **Step 2: Run the full test suite**
+- [x] **Step 2: Run the full test suite**
 
 Run: `npm test -- --run`
 Expected: PASS with the existing suite still green
 
-- [ ] **Step 3: Commit the verified vertical slice**
+- [x] **Step 3: Commit the verified vertical slice**
 
 ```bash
 git add src/app/missions/[id]/page.tsx src/components/missions src/lib/games/prisoners-dilemma/session.ts tests/unit

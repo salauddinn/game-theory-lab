@@ -1,6 +1,6 @@
 # Full Frontend Platform Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Expand the current homepage-first MVP into a full frontend-only GameTheoryLab product with a mission map, five fully playable missions, a reusable mission framework, a lab sandbox, a glossary, stronger interactivity, and lightweight game-like motion.
 
@@ -108,7 +108,7 @@
 - Test: `tests/unit/app/navigation.test.tsx`
 - Test: `tests/unit/lib/mission-framework/registry.test.ts`
 
-- [ ] **Step 1: Write the failing tests for navigation and registry**
+- [x] **Step 1: Write the failing tests for navigation and registry**
 
 ```tsx
 // tests/unit/app/navigation.test.tsx
@@ -152,13 +152,13 @@ describe("missionRegistry", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/app/navigation.test.tsx tests/unit/lib/mission-framework/registry.test.ts`
 
 Expected: FAIL because `AppNav`, `missionRegistry`, and `getMissionById` do not exist yet.
 
-- [ ] **Step 3: Add the registry, content, and real layout navigation**
+- [x] **Step 3: Add the registry, content, and real layout navigation**
 
 ```ts
 // src/lib/mission-framework/types.ts
@@ -301,13 +301,13 @@ export default function RootLayout({
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify they pass**
+- [x] **Step 4: Run the tests to verify they pass**
 
 Run: `npm test -- --run tests/unit/app/navigation.test.tsx tests/unit/lib/mission-framework/registry.test.ts`
 
 Expected: PASS with both test files green.
 
-- [ ] **Step 5: Commit the foundation work**
+- [x] **Step 5: Commit the foundation work**
 
 ```bash
 git add package.json package-lock.json src/components/nav/AppNav.tsx src/lib/content/missions.ts src/lib/content/glossary.ts src/lib/mission-framework/types.ts src/lib/mission-framework/registry.ts src/app/layout.tsx tests/unit/app/navigation.test.tsx tests/unit/lib/mission-framework/registry.test.ts
@@ -331,7 +331,7 @@ git commit -m "feat: add navigation and mission registry"
 - Test: `tests/unit/lib/mission-framework/progression.test.ts`
 - Test: `tests/unit/components/missions/MissionShell.test.tsx`
 
-- [ ] **Step 1: Write the failing tests for progression and shell rendering**
+- [x] **Step 1: Write the failing tests for progression and shell rendering**
 
 ```ts
 // tests/unit/lib/mission-framework/progression.test.ts
@@ -378,13 +378,13 @@ describe("MissionShell", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/lib/mission-framework/progression.test.ts tests/unit/components/missions/MissionShell.test.tsx`
 
 Expected: FAIL because the progression helpers and shared mission components do not exist yet.
 
-- [ ] **Step 3: Create the shared shell and progression helpers**
+- [x] **Step 3: Create the shared shell and progression helpers**
 
 ```ts
 // src/lib/mission-framework/progression.ts
@@ -463,13 +463,13 @@ export function MissionShell({
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify they pass**
+- [x] **Step 4: Run the tests to verify they pass**
 
 Run: `npm test -- --run tests/unit/lib/mission-framework/progression.test.ts tests/unit/components/missions/MissionShell.test.tsx`
 
 Expected: PASS with the shared shell and progression behavior green.
 
-- [ ] **Step 5: Commit the mission framework layer**
+- [x] **Step 5: Commit the mission framework layer**
 
 ```bash
 git add src/lib/mission-framework/progression.ts src/lib/mission-framework/storage.ts src/components/missions/shared/MissionPanel.tsx src/components/missions/MissionHero.tsx src/components/missions/ResultRevealCard.tsx src/components/missions/FutureUsePanel.tsx src/components/missions/TryNextPanel.tsx src/components/missions/MissionProgressRail.tsx src/components/missions/MissionShell.tsx tests/unit/lib/mission-framework/progression.test.ts tests/unit/components/missions/MissionShell.test.tsx
@@ -493,7 +493,7 @@ git commit -m "feat: add mission shell and progression model"
 - Test: `tests/unit/components/home/PrisonersDilemmaGame.test.tsx`
 - Test: `tests/unit/lib/game/resolveRound.test.ts`
 
-- [ ] **Step 1: Write the failing route and migration tests**
+- [x] **Step 1: Write the failing route and migration tests**
 
 ```tsx
 // tests/unit/app/mission-route.test.tsx
@@ -524,13 +524,13 @@ it("links players from the homepage tutorial into the full mission", async () =>
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/app/mission-route.test.tsx tests/unit/components/home/PrisonersDilemmaGame.test.tsx tests/unit/lib/game/resolveRound.test.ts`
 
 Expected: FAIL because the mission route and migrated mission module do not exist yet.
 
-- [ ] **Step 3: Move the Prisoner's Dilemma logic into a game module and build the mission page**
+- [x] **Step 3: Move the Prisoner's Dilemma logic into a game module and build the mission page**
 
 ```ts
 // src/lib/games/prisoners-dilemma/engine.ts
@@ -632,13 +632,13 @@ import Link from "next/link";
 </div>
 ```
 
-- [ ] **Step 4: Run the tests to verify the migrated mission still works**
+- [x] **Step 4: Run the tests to verify the migrated mission still works**
 
 Run: `npm test -- --run tests/unit/app/mission-route.test.tsx tests/unit/components/home/PrisonersDilemmaGame.test.tsx tests/unit/lib/game/resolveRound.test.ts`
 
 Expected: PASS with the Trust Fall route and homepage bridge working.
 
-- [ ] **Step 5: Commit the mission migration**
+- [x] **Step 5: Commit the mission migration**
 
 ```bash
 git add src/lib/games/prisoners-dilemma/types.ts src/lib/games/prisoners-dilemma/engine.ts src/lib/games/prisoners-dilemma/strategies.ts src/lib/games/prisoners-dilemma/explanations.ts src/components/missions/trust-fall/TrustFallPlaySurface.tsx src/app/missions/[id]/page.tsx src/app/page.tsx src/components/home/PrisonersDilemmaGame.tsx tests/unit/app/mission-route.test.tsx tests/unit/components/home/PrisonersDilemmaGame.test.tsx tests/unit/lib/game/resolveRound.test.ts
@@ -658,7 +658,7 @@ git commit -m "feat: migrate trust fall into mission system"
 - Modify: `src/app/missions/[id]/page.tsx`
 - Test: `tests/unit/lib/games/shared-well/engine.test.ts`
 
-- [ ] **Step 1: Write the failing tests for shared resource depletion**
+- [x] **Step 1: Write the failing tests for shared resource depletion**
 
 ```ts
 // tests/unit/lib/games/shared-well/engine.test.ts
@@ -689,13 +689,13 @@ describe("resolveSharedWellRound", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/lib/games/shared-well/engine.test.ts`
 
 Expected: FAIL because the Shared Well engine does not exist yet.
 
-- [ ] **Step 3: Implement the engine and mission play surface**
+- [x] **Step 3: Implement the engine and mission play surface**
 
 ```ts
 // src/lib/games/shared-well/engine.ts
@@ -764,13 +764,13 @@ export function SharedWellPlaySurface() {
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify the game rules work**
+- [x] **Step 4: Run the tests to verify the game rules work**
 
 Run: `npm test -- --run tests/unit/lib/games/shared-well/engine.test.ts`
 
 Expected: PASS with both depletion and recovery cases green.
 
-- [ ] **Step 5: Commit Mission 2**
+- [x] **Step 5: Commit Mission 2**
 
 ```bash
 git add src/lib/games/shared-well/types.ts src/lib/games/shared-well/agents.ts src/lib/games/shared-well/engine.ts src/lib/games/shared-well/explanations.ts src/components/missions/shared-well/SharedWellPlaySurface.tsx src/app/missions/[id]/page.tsx tests/unit/lib/games/shared-well/engine.test.ts
@@ -789,7 +789,7 @@ git commit -m "feat: add shared well mission"
 - Modify: `src/app/missions/[id]/page.tsx`
 - Test: `tests/unit/lib/games/sky-hunters/engine.test.ts`
 
-- [ ] **Step 1: Write the failing simulation tests**
+- [x] **Step 1: Write the failing simulation tests**
 
 ```ts
 // tests/unit/lib/games/sky-hunters/engine.test.ts
@@ -808,13 +808,13 @@ describe("simulateSkyHunters", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/lib/games/sky-hunters/engine.test.ts`
 
 Expected: FAIL because the Hawk-Dove simulator does not exist yet.
 
-- [ ] **Step 3: Implement the simulation and play surface**
+- [x] **Step 3: Implement the simulation and play surface**
 
 ```ts
 // src/lib/games/sky-hunters/engine.ts
@@ -876,13 +876,13 @@ export function SkyHuntersPlaySurface() {
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify the simulator is stable**
+- [x] **Step 4: Run the tests to verify the simulator is stable**
 
 Run: `npm test -- --run tests/unit/lib/games/sky-hunters/engine.test.ts`
 
 Expected: PASS with generation count and non-negative population coverage green.
 
-- [ ] **Step 5: Commit Mission 3**
+- [x] **Step 5: Commit Mission 3**
 
 ```bash
 git add src/lib/games/sky-hunters/types.ts src/lib/games/sky-hunters/engine.ts src/lib/games/sky-hunters/explanations.ts src/components/missions/sky-hunters/SkyHuntersPlaySurface.tsx src/app/missions/[id]/page.tsx tests/unit/lib/games/sky-hunters/engine.test.ts
@@ -902,7 +902,7 @@ git commit -m "feat: add sky hunters mission"
 - Modify: `src/app/missions/[id]/page.tsx`
 - Test: `tests/unit/lib/games/take-it-or-leave-it/engine.test.ts`
 
-- [ ] **Step 1: Write the failing ultimatum tests**
+- [x] **Step 1: Write the failing ultimatum tests**
 
 ```ts
 // tests/unit/lib/games/take-it-or-leave-it/engine.test.ts
@@ -923,13 +923,13 @@ describe("resolveUltimatumOffer", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/lib/games/take-it-or-leave-it/engine.test.ts`
 
 Expected: FAIL because the ultimatum resolver does not exist yet.
 
-- [ ] **Step 3: Implement the negotiation engine and play surface**
+- [x] **Step 3: Implement the negotiation engine and play surface**
 
 ```ts
 // src/lib/games/take-it-or-leave-it/engine.ts
@@ -995,13 +995,13 @@ export function UltimatumPlaySurface() {
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify acceptance logic**
+- [x] **Step 4: Run the tests to verify acceptance logic**
 
 Run: `npm test -- --run tests/unit/lib/games/take-it-or-leave-it/engine.test.ts`
 
 Expected: PASS with both fair and unfair offer behaviors green.
 
-- [ ] **Step 5: Commit Mission 4**
+- [x] **Step 5: Commit Mission 4**
 
 ```bash
 git add src/lib/games/take-it-or-leave-it/types.ts src/lib/games/take-it-or-leave-it/agents.ts src/lib/games/take-it-or-leave-it/engine.ts src/lib/games/take-it-or-leave-it/explanations.ts src/components/missions/take-it-or-leave-it/UltimatumPlaySurface.tsx src/app/missions/[id]/page.tsx tests/unit/lib/games/take-it-or-leave-it/engine.test.ts
@@ -1021,7 +1021,7 @@ git commit -m "feat: add ultimatum mission"
 - Modify: `src/app/missions/[id]/page.tsx`
 - Test: `tests/unit/lib/games/blind-auction/engine.test.ts`
 
-- [ ] **Step 1: Write the failing auction tests**
+- [x] **Step 1: Write the failing auction tests**
 
 ```ts
 // tests/unit/lib/games/blind-auction/engine.test.ts
@@ -1052,13 +1052,13 @@ describe("resolveBlindAuctionRound", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/lib/games/blind-auction/engine.test.ts`
 
 Expected: FAIL because the auction engine does not exist yet.
 
-- [ ] **Step 3: Implement the auction engine and mission play surface**
+- [x] **Step 3: Implement the auction engine and mission play surface**
 
 ```ts
 // src/lib/games/blind-auction/engine.ts
@@ -1126,13 +1126,13 @@ export function BlindAuctionPlaySurface() {
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify winner's-curse coverage**
+- [x] **Step 4: Run the tests to verify winner's-curse coverage**
 
 Run: `npm test -- --run tests/unit/lib/games/blind-auction/engine.test.ts`
 
 Expected: PASS with profitable and overpay scenarios green.
 
-- [ ] **Step 5: Commit Mission 5**
+- [x] **Step 5: Commit Mission 5**
 
 ```bash
 git add src/lib/games/blind-auction/types.ts src/lib/games/blind-auction/agents.ts src/lib/games/blind-auction/engine.ts src/lib/games/blind-auction/explanations.ts src/components/missions/blind-auction/BlindAuctionPlaySurface.tsx src/app/missions/[id]/page.tsx tests/unit/lib/games/blind-auction/engine.test.ts
@@ -1156,7 +1156,7 @@ git commit -m "feat: add blind auction mission"
 - Test: `tests/unit/components/missions/MissionMapGrid.test.tsx`
 - Test: `tests/unit/components/lab/LabConfigurator.test.tsx`
 
-- [ ] **Step 1: Write the failing page and component tests**
+- [x] **Step 1: Write the failing page and component tests**
 
 ```tsx
 // tests/unit/app/missions-page.test.tsx
@@ -1189,13 +1189,13 @@ describe("LabPage", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/app/missions-page.test.tsx tests/unit/app/lab-page.test.tsx tests/unit/app/glossary-page.test.tsx tests/unit/components/missions/MissionMapGrid.test.tsx tests/unit/components/lab/LabConfigurator.test.tsx`
 
 Expected: FAIL because the map, lab, and glossary pages do not exist yet.
 
-- [ ] **Step 3: Implement the supporting pages**
+- [x] **Step 3: Implement the supporting pages**
 
 ```tsx
 // src/components/missions/MissionMapGrid.tsx
@@ -1301,13 +1301,13 @@ export default function LabPage() {
 }
 ```
 
-- [ ] **Step 4: Run the tests to verify page coverage**
+- [x] **Step 4: Run the tests to verify page coverage**
 
 Run: `npm test -- --run tests/unit/app/missions-page.test.tsx tests/unit/app/lab-page.test.tsx tests/unit/app/glossary-page.test.tsx tests/unit/components/missions/MissionMapGrid.test.tsx tests/unit/components/lab/LabConfigurator.test.tsx`
 
 Expected: PASS with the support pages and map UI covered.
 
-- [ ] **Step 5: Commit the support pages**
+- [x] **Step 5: Commit the support pages**
 
 ```bash
 git add src/components/missions/MissionMapGrid.tsx src/components/lab/LabConfigurator.tsx src/components/lab/LabResults.tsx src/app/missions/page.tsx src/app/lab/page.tsx src/app/glossary/page.tsx tests/unit/app/missions-page.test.tsx tests/unit/app/lab-page.test.tsx tests/unit/app/glossary-page.test.tsx tests/unit/components/missions/MissionMapGrid.test.tsx tests/unit/components/lab/LabConfigurator.test.tsx
@@ -1330,7 +1330,7 @@ git commit -m "feat: add mission map glossary and lab pages"
 - Test: `tests/unit/app/page.test.tsx`
 - Test: `tests/unit/app/missions-page.test.tsx`
 
-- [ ] **Step 1: Write the failing UI behavior assertions for the new interactive shell**
+- [x] **Step 1: Write the failing UI behavior assertions for the new interactive shell**
 
 ```tsx
 // tests/unit/app/page.test.tsx
@@ -1353,13 +1353,13 @@ describe("HomePage", () => {
 });
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `npm test -- --run tests/unit/app/page.test.tsx tests/unit/app/missions-page.test.tsx`
 
 Expected: FAIL because the homepage and mission map do not yet expose the new campaign actions and animation classes.
 
-- [ ] **Step 3: Add the animation tokens and stronger action surfaces**
+- [x] **Step 3: Add the animation tokens and stronger action surfaces**
 
 ```css
 /* src/app/globals.css */
@@ -1429,7 +1429,7 @@ export function ResultRevealCard({ children }: { children: React.ReactNode }) {
 }
 ```
 
-- [ ] **Step 4: Run full verification**
+- [x] **Step 4: Run full verification**
 
 Run: `npm test -- --run`
 
@@ -1439,7 +1439,7 @@ Run: `npm run build`
 
 Expected: PASS with the Next.js production build completing successfully.
 
-- [ ] **Step 5: Commit the final product polish**
+- [x] **Step 5: Commit the final product polish**
 
 ```bash
 git add src/app/globals.css src/app/page.tsx src/components/home/HeroIntro.tsx src/components/home/MiniDemoStrip.tsx src/components/missions/MissionShell.tsx src/components/missions/ResultRevealCard.tsx src/components/missions/MissionMapGrid.tsx src/app/missions/page.tsx tests/unit/app/page.test.tsx tests/unit/app/missions-page.test.tsx

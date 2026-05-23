@@ -1,30 +1,76 @@
-# Game Theory Lab
+# 🎮 Game Theory Lab
 
-An interactive web application for exploring, simulating, and learning about Game Theory concepts. Built with Next.js and Tailwind CSS.
+An interactive web platform designed to make game theory as addictive and intuitive as a strategy game. By transforming complex mathematical concepts into a **play-first** experience, users can explore human dilemmas, discover invisible incentives, and learn through doing.
 
-## Features
-- Interactive game theory simulations
-- Modern, responsive UI
+![Game Theory Lab Preview](https://via.placeholder.com/800x400?text=Game+Theory+Lab)
 
-## Tech Stack
-- Next.js (App Router)
-- React 19
-- Tailwind CSS
-- TypeScript
+## 🎯 Features
 
-## Getting Started
+- **Interactive Simulations:** Play through relatable scenarios like the Prisoner's Dilemma ("Trust Fall").
+- **Dynamic AI Personas:** Test your strategies against different adaptive agent personalities (e.g., "Tit-for-Tat", "The Grudge").
+- **Visual Insights:** Live heatmaps and charts show the direct impact of your decisions and the evolution of cooperation over time.
+- **Modern Gamified UI:** A rich, responsive interface with a beautiful dark/light mode ("Coastal Mist") and satisfying micro-animations.
+- **Zero-to-Hero Learning:** Intuitive explanations and "Jargon Buster" tooltips strip away intimidating academic terminology.
 
-First, install the dependencies:
+## 🚀 Getting Started
+
+The project is entirely frontend-driven (React 19 + Next.js App Router), requiring no backend setup for the core experience.
+
+### Prerequisites
+- Node.js (v18+)
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/game-theory-lab.git
+   cd game-theory-lab
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the lab in action.
+
+## 🛠 Tech Stack
+
+- **Framework:** [Next.js 15 (App Router)](https://nextjs.org/)
+- **UI Library:** [React 19](https://react.dev/)
+- **Styling:** [Tailwind CSS 3](https://tailwindcss.com/) + CSS Modules/Variables for robust themes
+- **Charts:** [Recharts](https://recharts.org/)
+- **Testing:** [Vitest](https://vitest.dev/) & React Testing Library
+
+## 🧪 Running Tests
+
+Game Theory Lab is backed by a robust suite of unit and component tests ensuring game engine determinism and UI stability.
+
 ```bash
-npm install
+# Run tests once
+npm run test -- --run
+
+# Run tests in watch mode
+npm run test
 ```
 
-Then, run the development server:
-```bash
-npm run dev
-```
+## 🗺 Roadmap
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The current version represents a complete "Frontend-Only MVP". Planned future extensions include:
+- **PvP Arena:** Real-time 1v1 multiplayer duels via WebSockets.
+- **Accounts & Leaderboards:** Global ELO rankings and persistent progression.
+- **Agent Sandbox Builder:** A visual logic editor allowing players to craft and test custom AI behaviors.
 
-## License
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check out the [issues page](https://github.com/your-username/game-theory-lab/issues) if you'd like to help expand the lab.
+
+## 📄 License
+
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
