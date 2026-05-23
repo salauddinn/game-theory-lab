@@ -19,7 +19,7 @@
   "bugs": {
     "url": "https://github.com/salauddinn/game-theory-lab/issues"
   },
-  "homepage": "https://github.com/salauddinn/game-theory-lab#readme",
+  "homepage": "https://game-theory-lab-seven.vercel.app/",
   "engines": {
     "node": ">=20.19.0",
     "npm": ">=10"

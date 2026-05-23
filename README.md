@@ -7,6 +7,8 @@
 
 An interactive web platform designed to make game theory as addictive and intuitive as a strategy game. By transforming complex mathematical concepts into a **play-first** experience, users can explore human dilemmas, discover invisible incentives, and learn through doing.
 
+**Live Demo:** [game-theory-lab-seven.vercel.app](https://game-theory-lab-seven.vercel.app/)
+
 ![Game Theory Lab Preview](./public/screenshots/home.png)
 
 ## 🎯 Features
