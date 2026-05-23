@@ -2,3 +2,9 @@ node_modules/
 .next/
 .superpowers/
 .worktrees/
+
+# OS & Secrets
+.DS_Store
+.env
+.env.local
+.env.*

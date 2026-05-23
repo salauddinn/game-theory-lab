@@ -54,3 +54,10 @@ Before saying a task is done:
 2. Confirm exit status and key output.
 3. Update `<project-root>/docs/plans/task.md`.
 4. Report evidence, then claim completion.
+
+## Tooling Restrictions — STRICT
+
+- **NEVER use the `gh` (GitHub CLI) command** in this repository.
+  - Do not run `gh pr ...`, `gh run ...`, `gh repo ...`, `gh issue ...`, `gh api ...`, or any other `gh` subcommand.
+  - For git operations, use plain `git` (push, pull, log, etc.).
+  - If you need CI status or PR information, ask the user to share it from the GitHub web UI.
