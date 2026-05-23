@@ -1,13 +1,11 @@
 # 🎮 Game Theory Lab
 
-[![Deploy to GitHub Pages](https://github.com/salauddinn/game-theory-lab/actions/workflows/deploy.yml/badge.svg)](https://github.com/salauddinn/game-theory-lab/actions/workflows/deploy.yml)
+[![CI](https://github.com/salauddinn/game-theory-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/salauddinn/game-theory-lab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev/)
 
 An interactive web platform designed to make game theory as addictive and intuitive as a strategy game. By transforming complex mathematical concepts into a **play-first** experience, users can explore human dilemmas, discover invisible incentives, and learn through doing.
-
-**🔗 Live Demo:** [salauddinn.github.io/game-theory-lab](https://salauddinn.github.io/game-theory-lab/)
 
 ![Game Theory Lab Preview](./public/screenshots/home.png)
 
@@ -56,14 +54,19 @@ The project is entirely frontend-driven (React 19 + Next.js App Router), requiri
 
 ## 🚢 Deployment
 
-The site is deployed automatically to **GitHub Pages** on every push to `main` via the workflow in [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml).
+Game Theory Lab is intended to deploy on **Vercel**.
 
-To enable Pages on a fork: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+Import `https://github.com/salauddinn/game-theory-lab` in Vercel and use the default Next.js settings:
 
-To produce a local static build:
+- Install command: `npm ci`
+- Build command: `npm run build`
+- Framework preset: Next.js
+
+To check the production build locally:
 
 ```bash
-npm run build   # outputs to ./out
+npm run build
+npm run start
 ```
 
 ## 🧪 Running Tests
