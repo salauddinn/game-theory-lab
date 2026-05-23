@@ -71,6 +71,12 @@ The current version represents a complete "Frontend-Only MVP". Planned future ex
 
 Contributions, issues, and feature requests are welcome! Feel free to check out the [issues page](https://github.com/your-username/game-theory-lab/issues) if you'd like to help expand the lab.
 
+## ☕ Support the Project
+
+Game Theory Lab is an open-source project designed and built with ❤️ by **Salauddin**. If you found this tool helpful for learning, teaching, or just having fun, consider buying me a coffee to support future updates!
+
+<a href="https://www.buymeacoffee.com/salauddin.n" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
