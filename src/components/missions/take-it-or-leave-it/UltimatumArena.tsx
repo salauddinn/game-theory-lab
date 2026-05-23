@@ -4,6 +4,7 @@ import { ReactNode, useState } from "react";
 import { MissionArenaShell } from "@/components/missions/MissionArenaShell";
 import { SystemStateCard } from "@/components/missions/shared/SystemStateCard";
 import { RoundHistory } from "@/components/missions/shared/RoundHistory";
+import type { RoundHistoryItem } from "@/components/missions/shared/RoundHistory";
 import { resolveUltimatumOffer } from "@/lib/games/take-it-or-leave-it/engine";
 
 export function UltimatumArena({
@@ -33,7 +34,7 @@ export function UltimatumArena({
   const pot = 10;
   const [currentRound, setCurrentRound] = useState(0);
   const [offer, setOffer] = useState(5);
-  const [history, setHistory] = useState<any[]>([]);
+  const [history, setHistory] = useState<RoundHistoryItem[]>([]);
   const [totalProfit, setTotalProfit] = useState(0);
 
   const completed = currentRound >= personas.length;

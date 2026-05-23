@@ -4,6 +4,7 @@ import { ReactNode, useState, useEffect } from "react";
 import { MissionArenaShell } from "@/components/missions/MissionArenaShell";
 import { SystemStateCard } from "@/components/missions/shared/SystemStateCard";
 import { RoundHistory } from "@/components/missions/shared/RoundHistory";
+import type { RoundHistoryItem } from "@/components/missions/shared/RoundHistory";
 import { resolveBlindAuctionRound } from "@/lib/games/blind-auction/engine";
 
 export function BlindAuctionArena({
@@ -27,7 +28,7 @@ export function BlindAuctionArena({
   const [currentRound, setCurrentRound] = useState(1);
   const [playerValue, setPlayerValue] = useState(0);
   const [bid, setBid] = useState(0);
-  const [history, setHistory] = useState<any[]>([]);
+  const [history, setHistory] = useState<RoundHistoryItem[]>([]);
   const [totalProfit, setTotalProfit] = useState(0);
   const [wins, setWins] = useState(0);
 

@@ -91,7 +91,7 @@ Everything runs in the browser. The game engine, AI agents, and visualizations a
 │  │ Comps  │  │ Agents, Payoff │  │
 │  └────────┘  └────────────────┘  │
 │  ┌────────────────────────────┐  │
-│  │ Charts (Recharts)          │  │
+│  │ Browser visualizations     │  │
 │  └────────────────────────────┘  │
 └──────────────────────────────────┘
         Hosted on Vercel (free)
@@ -108,7 +108,7 @@ Everything runs in the browser. The game engine, AI agents, and visualizations a
 ---
 
 # 💻 Tech Stack
-Frontend: Next.js, Tailwind, Recharts  
+Frontend: Next.js, React, Tailwind CSS
 Backend: None (MVP) → FastAPI (future)  
 Hosting: Vercel (free tier)  
 

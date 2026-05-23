@@ -1,9 +1,7 @@
-import type { Move } from "@/lib/game/types";
-
 export type RoundHistoryItem = {
   roundNumber: number;
-  playerMove: Move;
-  aiMove: Move;
+  playerMove: string;
+  aiMove: string;
   predictionMatched: boolean | null;
 };
 

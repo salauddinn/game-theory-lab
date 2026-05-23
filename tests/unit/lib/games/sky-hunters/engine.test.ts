@@ -8,6 +8,6 @@ describe("simulateSkyHunters", () => {
 
   it("keeps population values non-negative", () => {
     const result = simulateSkyHunters({ hawks: 80, doves: 20, generations: 8 });
-    expect(result.snapshots.every((snapshot: any) => snapshot.hawks >= 0 && snapshot.doves >= 0)).toBe(true);
+    expect(result.snapshots.every((snapshot) => snapshot.hawks >= 0 && snapshot.doves >= 0)).toBe(true);
   });
 });

@@ -4,6 +4,7 @@ import { ReactNode, useState } from "react";
 import { MissionArenaShell } from "@/components/missions/MissionArenaShell";
 import { SystemStateCard } from "@/components/missions/shared/SystemStateCard";
 import { simulateSkyHunters } from "@/lib/games/sky-hunters/engine";
+import type { SkyHuntersSnapshot } from "@/lib/games/sky-hunters/types";
 
 export function SkyHuntersArena({
   title,
@@ -25,7 +26,7 @@ export function SkyHuntersArena({
   const [hawks, setHawks] = useState(60);
   const [doves, setDoves] = useState(40);
   const [generations, setGenerations] = useState(12);
-  const [snapshots, setSnapshots] = useState<any[]>([]);
+  const [snapshots, setSnapshots] = useState<SkyHuntersSnapshot[]>([]);
 
   const completed = snapshots.length > 0;
 

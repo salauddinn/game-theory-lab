@@ -4,6 +4,7 @@ import { ReactNode, useState } from "react";
 import { MissionArenaShell } from "@/components/missions/MissionArenaShell";
 import { SystemStateCard } from "@/components/missions/shared/SystemStateCard";
 import { RoundHistory } from "@/components/missions/shared/RoundHistory";
+import type { RoundHistoryItem } from "@/components/missions/shared/RoundHistory";
 import { resolveSharedWellRound } from "@/lib/games/shared-well/engine";
 
 export function SharedWellArena({
@@ -26,7 +27,7 @@ export function SharedWellArena({
   const [wellLevel, setWellLevel] = useState(100);
   const [currentRound, setCurrentRound] = useState(1);
   const maxRounds = 10;
-  const [history, setHistory] = useState<any[]>([]);
+  const [history, setHistory] = useState<RoundHistoryItem[]>([]);
 
   const completed = wellLevel === 0 || currentRound > maxRounds;
 
