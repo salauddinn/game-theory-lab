@@ -2,7 +2,7 @@
 
 An interactive web platform designed to make game theory as addictive and intuitive as a strategy game. By transforming complex mathematical concepts into a **play-first** experience, users can explore human dilemmas, discover invisible incentives, and learn through doing.
 
-![Game Theory Lab Preview](https://via.placeholder.com/800x400?text=Game+Theory+Lab)
+![Game Theory Lab Preview](./public/screenshots/home.png)
 
 ## 🎯 Features
 
@@ -59,6 +59,16 @@ npm run test -- --run
 # Run tests in watch mode
 npm run test
 ```
+
+## 📸 Screenshots
+
+| Homepage | Missions Map |
+| --- | --- |
+| ![Homepage](./public/screenshots/home.png) | ![Missions Map](./public/screenshots/missions.png) |
+
+| Mission Arena (Trust Fall) | Simulation Lab |
+| --- | --- |
+| ![Trust Fall](./public/screenshots/trust-fall.png) | ![Simulation Lab](./public/screenshots/lab.png) |
 
 ## 🗺 Roadmap
 
