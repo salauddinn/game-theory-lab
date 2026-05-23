@@ -24,8 +24,8 @@ An interactive web platform designed to make game theory as addictive and intuit
 The project is entirely frontend-driven (React 19 + Next.js App Router), requiring no backend setup for the core experience.
 
 ### Prerequisites
-- Node.js 20.19+
-- npm 10+
+- Node.js 24.13+
+- npm 11.6+
 
 ### Installation
 

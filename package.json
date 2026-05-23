@@ -1,6 +1,7 @@
 {
   "name": "game-theory-lab",
   "version": "0.1.0",
+  "packageManager": "npm@11.6.2",
   "description": "An interactive web application for exploring, simulating, and learning about Game Theory concepts.",
   "keywords": [
     "game-theory",
@@ -21,8 +22,8 @@
   },
   "homepage": "https://game-theory-lab-seven.vercel.app/",
   "engines": {
-    "node": ">=20.19.0",
-    "npm": ">=10"
+    "node": ">=24.13.0 <25",
+    "npm": ">=11.6.0"
   },
   "scripts": {
     "dev": "next dev",
@@ -37,11 +38,13 @@
     "react-dom": "^19.2.6"
   },
   "devDependencies": {
+    "@emnapi/core": "^1.10.0",
+    "@emnapi/runtime": "^1.10.0",
     "@eslint/eslintrc": "^3.3.3",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.1",
-    "@types/node": "^22.19.19",
+    "@types/node": "^24.12.4",
     "@types/react": "^19.2.15",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
