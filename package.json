@@ -33,7 +33,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "next": "^15.5.18",
+    "next": "^15.5.31",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
@@ -50,12 +50,12 @@
     "@vitejs/plugin-react": "^5.1.1",
     "autoprefixer": "^10.5.0",
     "eslint": "^9.39.1",
-    "eslint-config-next": "^15.5.18",
+    "eslint-config-next": "^15.5.31",
     "jsdom": "^29.1.1",
     "postcss": "^8.5.15",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3",
-    "vite": "^8.0.14",
+    "vite": "^8.1.7",
     "vitest": "^4.1.7"
   },
   "overrides": {
